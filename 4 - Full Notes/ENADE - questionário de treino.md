@@ -9,7 +9,7 @@ Tags: [[Estudo]], [[Programação]]
 
 Simulado no estilo do ENADE, montado a partir da pesquisa em [[ENADE - assuntos mais cobrados]]. São **23 questões objetivas** (5 de Formação Geral e 18 de Componente Específico de Computação) e **3 discursivas**. O gabarito comentado está no fim, recolhido.
 
-Como usar: marque a alternativa trocando `[ ]` por `[x]`. Tente fazer em até 2h30 sem consultar nada.
+Como usar: marque a alternativa trocando `- [ ]` por `[x]`. Tente fazer em até 2h30 sem consultar nada.
 
 ---
 
@@ -27,11 +27,11 @@ III. A remoção de todo conteúdo considerado controverso, sem critérios trans
 
 É correto o que se afirma em
 
-[ ] a) I, apenas.
-[ ] b) III, apenas.
-[ ] c) I e II, apenas.
-[ ] d) II e III, apenas.
-[ ] e) I, II e III.
+- [x] a) I, apenas.
+- [ ] b) III, apenas.
+- [ ] c) I e II, apenas.
+- [ ] d) II e III, apenas.
+- [ ] e) I, II e III.
 
 ### Questão 2
 
@@ -47,11 +47,11 @@ II. esses equipamentos contêm metais pesados, como chumbo, cádmio e mercúrio,
 
 A respeito dessas asserções, assinale a opção correta.
 
-[ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
-[ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
-[ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
-[ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
-[ ] e) As asserções I e II são proposições falsas.
+- [x] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
+- [ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
+- [ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+- [ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
+- [ ] e) As asserções I e II são proposições falsas.
 
 ### Questão 3
 
@@ -65,11 +65,11 @@ A respeito dessas asserções, assinale a opção correta.
 
 Com base na tabela, conclui-se que
 
-[ ] a) a região C teve o maior crescimento em pontos percentuais no período.
-[ ] b) a região B teve crescimento relativo de 40% no período.
-[ ] c) a diferença entre a região com maior e a com menor acesso aumentou de 2019 para 2023.
-[ ] d) a região A dobrou seu percentual de domicílios conectados.
-[ ] e) as três regiões cresceram a mesma quantidade de pontos percentuais.
+- [ ] a) a região C teve o maior crescimento em pontos percentuais no período.
+- [ ] b) a região B teve crescimento relativo de 40% no período.
+- [ ] c) a diferença entre a região com maior e a com menor acesso aumentou de 2019 para 2023.
+- [ ] d) a região A dobrou seu percentual de domicílios conectados.
+- [ ] e) as três regiões cresceram a mesma quantidade de pontos percentuais.
 
 ### Questão 4
 
@@ -83,11 +83,11 @@ III. A renda desses trabalhadores é garantida por lei, independentemente do nú
 
 É correto o que se afirma em
 
-[ ] a) I, apenas.
-[ ] b) II, apenas.
-[ ] c) III, apenas.
-[ ] d) I e II, apenas.
-[ ] e) I, II e III.
+- [ ] a) I, apenas.
+- [ ] b) II, apenas.
+- [ ] c) III, apenas.
+- [ ] d) I e II, apenas.
+- [ ] e) I, II e III.
 
 ### Questão 5
 
@@ -95,11 +95,11 @@ III. A renda desses trabalhadores é garantida por lei, independentemente do nú
 
 Uma prática adequada de acessibilidade digital para esse portal é
 
-[ ] a) transmitir informações importantes apenas pela cor dos elementos.
-[ ] b) desabilitar a navegação por teclado para evitar cliques acidentais.
-[ ] c) inserir textos dentro de imagens, sem versão textual, para preservar o layout.
-[ ] d) usar um CAPTCHA visual como única forma de verificação.
-[ ] e) fornecer texto alternativo descritivo para imagens e legendas para vídeos.
+- [ ] a) transmitir informações importantes apenas pela cor dos elementos.
+- [ ] b) desabilitar a navegação por teclado para evitar cliques acidentais.
+- [ ] c) inserir textos dentro de imagens, sem versão textual, para preservar o layout.
+- [ ] d) usar um CAPTCHA visual como única forma de verificação.
+- [ ] e) fornecer texto alternativo descritivo para imagens e legendas para vídeos.
 
 ---
 
@@ -120,11 +120,11 @@ fim para
 
 A complexidade de tempo desse algoritmo, em notação O, é
 
-[ ] a) O(log n).
-[ ] b) O(n).
-[ ] c) O(n log n).
-[ ] d) O(n²).
-[ ] e) O(2ⁿ).
+- [ ] a) O(log n).
+- [ ] b) O(n).
+- [ ] c) O(n log n).
+- [ ] d) O(n²).
+- [ ] e) O(2ⁿ).
 
 ### Questão 7
 
@@ -134,11 +134,11 @@ Uma pilha inicialmente vazia recebe a seguinte sequência de operações:
 
 A sequência de valores desempilhados e o elemento no topo da pilha ao final são, respectivamente,
 
-[ ] a) 1, 3, 4 e topo 5.
-[ ] b) 2, 4, 3 e topo 5.
-[ ] c) 2, 3, 4 e topo 1.
-[ ] d) 4, 3, 2 e topo 5.
-[ ] e) 2, 4, 3 e topo 1.
+- [ ] a) 1, 3, 4 e topo 5.
+- [ ] b) 2, 4, 3 e topo 5.
+- [ ] c) 2, 3, 4 e topo 1.
+- [ ] d) 4, 3, 2 e topo 5.
+- [ ] e) 2, 4, 3 e topo 1.
 
 ### Questão 8
 
@@ -146,11 +146,11 @@ As chaves `50, 30, 70, 20, 40, 60, 80, 35` são inseridas, nessa ordem, em uma �
 
 O percurso em **pós-ordem** dessa árvore é
 
-[ ] a) 20, 30, 35, 40, 50, 60, 70, 80.
-[ ] b) 50, 30, 20, 40, 35, 70, 60, 80.
-[ ] c) 20, 35, 40, 30, 60, 80, 70, 50.
-[ ] d) 50, 30, 70, 20, 40, 60, 80, 35.
-[ ] e) 35, 40, 20, 30, 80, 60, 70, 50.
+- [ ] a) 20, 30, 35, 40, 50, 60, 70, 80.
+- [ ] b) 50, 30, 20, 40, 35, 70, 60, 80.
+- [ ] c) 20, 35, 40, 30, 60, 80, 70, 50.
+- [ ] d) 50, 30, 70, 20, 40, 60, 80, 35.
+- [ ] e) 35, 40, 20, 30, 80, 60, 70, 50.
 
 ### Questão 9
 
@@ -164,11 +164,11 @@ III. Em um grafo não ponderado, a busca em largura (BFS) encontra o caminho com
 
 É correto o que se afirma em
 
-[ ] a) I, apenas.
-[ ] b) II, apenas.
-[ ] c) I e III, apenas.
-[ ] d) II e III, apenas.
-[ ] e) I, II e III.
+- [ ] a) I, apenas.
+- [ ] b) II, apenas.
+- [ ] c) I e III, apenas.
+- [ ] d) II e III, apenas.
+- [ ] e) I, II e III.
 
 ### Questão 10
 
@@ -182,11 +182,11 @@ II. o Merge Sort é um algoritmo de ordenação *in-place*, que não precisa de 
 
 A respeito dessas asserções, assinale a opção correta.
 
-[ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
-[ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
-[ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
-[ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
-[ ] e) As asserções I e II são proposições falsas.
+- [ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
+- [ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
+- [ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+- [ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
+- [ ] e) As asserções I e II são proposições falsas.
 
 ### Questão 11
 
@@ -223,11 +223,11 @@ HAVING COUNT(*) > 2;
 
 O resultado da consulta é
 
-[ ] a) duas linhas: Ana (7.25) e Carla (7.17).
-[ ] b) nenhuma linha.
-[ ] c) três linhas: Ana (7.25), Bruno (7.0) e Carla (7.17).
-[ ] d) duas linhas: Carla (7.17) e Diego (sem média).
-[ ] e) uma linha: Carla (7.17).
+- [ ] a) duas linhas: Ana (7.25) e Carla (7.17).
+- [ ] b) nenhuma linha.
+- [ ] c) três linhas: Ana (7.25), Bruno (7.0) e Carla (7.17).
+- [ ] d) duas linhas: Carla (7.17) e Diego (sem média).
+- [ ] e) uma linha: Carla (7.17).
 
 ### Questão 12
 
@@ -239,11 +239,11 @@ Considere a relação `Pedido(num_pedido, cod_produto, data, cod_cliente, nome_c
 
 Sobre essa relação, é correto afirmar que
 
-[ ] a) ela viola a 2FN, pois há atributos que dependem apenas de parte da chave primária.
-[ ] b) ela está na 3FN, pois todos os atributos dependem da chave primária.
-[ ] c) ela viola a 1FN, porque tem chave primária composta.
-[ ] d) para chegar à 3FN basta remover o atributo `qtd`.
-[ ] e) o atributo `nome_cliente` depende diretamente de `cod_produto`.
+- [ ] a) ela viola a 2FN, pois há atributos que dependem apenas de parte da chave primária.
+- [ ] b) ela está na 3FN, pois todos os atributos dependem da chave primária.
+- [ ] c) ela viola a 1FN, porque tem chave primária composta.
+- [ ] d) para chegar à 3FN basta remover o atributo `qtd`.
+- [ ] e) o atributo `nome_cliente` depende diretamente de `cod_produto`.
 
 ### Questão 13
 
@@ -257,11 +257,11 @@ Sobre essa relação, é correto afirmar que
 
 A anomalia descrita e a propriedade ACID violada são, respectivamente,
 
-[ ] a) leitura fantasma e atomicidade.
-[ ] b) leitura suja e consistência.
-[ ] c) deadlock e durabilidade.
-[ ] d) atualização perdida e isolamento.
-[ ] e) violação de integridade referencial e consistência.
+- [ ] a) leitura fantasma e atomicidade.
+- [ ] b) leitura suja e consistência.
+- [ ] c) deadlock e durabilidade.
+- [ ] d) atualização perdida e isolamento.
+- [ ] e) violação de integridade referencial e consistência.
 
 ### Questão 14
 
@@ -276,11 +276,11 @@ IV. O escopo da Sprint pode ser esclarecido e renegociado com o Product Owner, d
 
 É correto o que se afirma em
 
-[ ] a) I e II, apenas.
-[ ] b) I e III, apenas.
-[ ] c) II e IV, apenas.
-[ ] d) II, III e IV, apenas.
-[ ] e) I, II e IV, apenas.
+- [ ] a) I e II, apenas.
+- [ ] b) I e III, apenas.
+- [ ] c) II e IV, apenas.
+- [ ] d) II, III e IV, apenas.
+- [ ] e) I, II e IV, apenas.
 
 ### Questão 15
 
@@ -288,11 +288,11 @@ IV. O escopo da Sprint pode ser esclarecido e renegociado com o Product Owner, d
 
 O padrão de projeto mais adequado para essa situação é o
 
-[ ] a) Strategy.
-[ ] b) Singleton.
-[ ] c) Observer.
-[ ] d) Adapter.
-[ ] e) Composite.
+- [ ] a) Strategy.
+- [ ] b) Singleton.
+- [ ] c) Observer.
+- [ ] d) Adapter.
+- [ ] e) Composite.
 
 ### Questão 16
 
@@ -300,11 +300,11 @@ Um campo de cadastro aceita idades inteiras de **18 a 60 anos, inclusive**. Um t
 
 O conjunto de valores de teste mais adequado a essa técnica é
 
-[ ] a) 0, 30, 100.
-[ ] b) 17, 18, 60, 61.
-[ ] c) 18, 39, 60.
-[ ] d) 19, 59.
-[ ] e) −1, 0, 1.
+- [ ] a) 0, 30, 100.
+- [ ] b) 17, 18, 60, 61.
+- [ ] c) 18, 39, 60.
+- [ ] d) 19, 59.
+- [ ] e) −1, 0, 1.
 
 ### Questão 17
 
@@ -318,11 +318,11 @@ II. o UDP não faz retransmissão de segmentos nem controle de congestionamento,
 
 A respeito dessas asserções, assinale a opção correta.
 
-[ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
-[ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
-[ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
-[ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
-[ ] e) As asserções I e II são proposições falsas.
+- [ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
+- [ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
+- [ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+- [ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
+- [ ] e) As asserções I e II são proposições falsas.
 
 ### Questão 18
 
@@ -330,11 +330,11 @@ Um administrador de redes recebeu o bloco `192.168.10.0/26` para um laboratório
 
 O número de endereços utilizáveis por hosts e a máscara de sub-rede correspondente são, respectivamente,
 
-[ ] a) 64 hosts e 255.255.255.192.
-[ ] b) 62 hosts e 255.255.255.224.
-[ ] c) 30 hosts e 255.255.255.224.
-[ ] d) 126 hosts e 255.255.255.128.
-[ ] e) 62 hosts e 255.255.255.192.
+- [ ] a) 64 hosts e 255.255.255.192.
+- [ ] b) 62 hosts e 255.255.255.224.
+- [ ] c) 30 hosts e 255.255.255.224.
+- [ ] d) 126 hosts e 255.255.255.128.
+- [ ] e) 62 hosts e 255.255.255.192.
 
 ### Questão 19
 
@@ -346,11 +346,11 @@ III. O algoritmo do banqueiro é uma técnica de detecção, aplicada somente de
 
 É correto o que se afirma em
 
-[ ] a) I, apenas.
-[ ] b) III, apenas.
-[ ] c) I e II, apenas.
-[ ] d) II e III, apenas.
-[ ] e) I, II e III.
+- [ ] a) I, apenas.
+- [ ] b) III, apenas.
+- [ ] c) I e II, apenas.
+- [ ] d) II e III, apenas.
+- [ ] e) I, II e III.
 
 ### Questão 20
 
@@ -358,11 +358,11 @@ Considere a proposição: "Se o sistema está online, então o backup foi execut
 
 A negação lógica dessa proposição é
 
-[ ] a) Se o sistema não está online, então o backup não foi executado.
-[ ] b) O sistema está online e o backup não foi executado.
-[ ] c) O sistema não está online ou o backup foi executado.
-[ ] d) Se o backup não foi executado, então o sistema não está online.
-[ ] e) O sistema não está online e o backup foi executado.
+- [ ] a) Se o sistema não está online, então o backup não foi executado.
+- [ ] b) O sistema está online e o backup não foi executado.
+- [ ] c) O sistema não está online ou o backup foi executado.
+- [ ] d) Se o backup não foi executado, então o sistema não está online.
+- [ ] e) O sistema não está online e o backup foi executado.
 
 ### Questão 21
 
@@ -375,11 +375,11 @@ IV. L pode ser gerada por uma gramática livre de contexto.
 
 É correto o que se afirma em
 
-[ ] a) I e II, apenas.
-[ ] b) I e III, apenas.
-[ ] c) III e IV, apenas.
-[ ] d) I, II e IV, apenas.
-[ ] e) II, III e IV, apenas.
+- [ ] a) I e II, apenas.
+- [ ] b) I e III, apenas.
+- [ ] c) III e IV, apenas.
+- [ ] d) I, II e IV, apenas.
+- [ ] e) II, III e IV, apenas.
 
 ### Questão 22
 
@@ -387,11 +387,11 @@ IV. L pode ser gerada por uma gramática livre de contexto.
 
 Sobre esse resultado, é correto afirmar que
 
-[ ] a) o modelo sofre de *underfitting*, e a solução é aumentar indefinidamente a taxa de aprendizado.
-[ ] b) o modelo generaliza bem, pois a acurácia de treino é alta.
-[ ] c) a diferença prova que houve vazamento de dados no conjunto de validação, que deve ser descartado.
-[ ] d) o modelo sofre de *overfitting*, e regularização, mais dados de treino ou um modelo menos complexo podem ajudar.
-[ ] e) deveria ser usado aprendizado não supervisionado, pois os dados têm rótulos.
+- [ ] a) o modelo sofre de *underfitting*, e a solução é aumentar indefinidamente a taxa de aprendizado.
+- [ ] b) o modelo generaliza bem, pois a acurácia de treino é alta.
+- [ ] c) a diferença prova que houve vazamento de dados no conjunto de validação, que deve ser descartado.
+- [ ] d) o modelo sofre de *overfitting*, e regularização, mais dados de treino ou um modelo menos complexo podem ajudar.
+- [ ] e) deveria ser usado aprendizado não supervisionado, pois os dados têm rótulos.
 
 ### Questão 23
 
@@ -399,11 +399,11 @@ Sobre esse resultado, é correto afirmar que
 
 O procedimento correto de assinatura digital, nesse caso, é
 
-[ ] a) Alice gera o hash do contrato e o cifra com a sua chave privada; Bob verifica a assinatura com a chave pública de Alice, o que garante autenticidade, integridade e não repúdio.
-[ ] b) Alice cifra o contrato com a chave pública de Bob, o que garante o não repúdio.
-[ ] c) Alice e Bob usam uma chave simétrica compartilhada, o que garante o não repúdio.
-[ ] d) Bob verifica a assinatura com a chave privada de Alice.
-[ ] e) A assinatura digital garante a confidencialidade do contrato e dispensa qualquer cifragem.
+- [ ] a) Alice gera o hash do contrato e o cifra com a sua chave privada; Bob verifica a assinatura com a chave pública de Alice, o que garante autenticidade, integridade e não repúdio.
+- [ ] b) Alice cifra o contrato com a chave pública de Bob, o que garante o não repúdio.
+- [ ] c) Alice e Bob usam uma chave simétrica compartilhada, o que garante o não repúdio.
+- [ ] d) Bob verifica a assinatura com a chave privada de Alice.
+- [ ] e) A assinatura digital garante a confidencialidade do contrato e dispensa qualquer cifragem.
 
 ---
 
