@@ -11,10 +11,14 @@
             "id": "388260e9a6abe12f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Correção do Simulado ENADE — Resultado e diagnóstico"
             }
           }
         ]
@@ -206,7 +210,7 @@
     "4 - Full Notes/Notação Big O.md",
     "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
     "4 - Full Notes/ENADE - questionario de treino 2.md",
-    "4 - Full Notes/29.11.2026.md",
+    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "3 - Indexes/ENADE.md",
     "4 - Full Notes/3.5 - Planejamentos/Sem título.md",
     "1 - Templates/Sem título.md",
