@@ -65,7 +65,7 @@ A respeito dessas asserções, assinale a opção correta.
 
 Com base na tabela, conclui-se que
 
-- [ ] a) a região C teve o maior crescimento em pontos percentuais no período.
+- [x] a) a região C teve o maior crescimento em pontos percentuais no período.
 - [ ] b) a região B teve crescimento relativo de 40% no período.
 - [ ] c) a diferença entre a região com maior e a com menor acesso aumentou de 2019 para 2023.
 - [ ] d) a região A dobrou seu percentual de domicílios conectados.
@@ -86,7 +86,7 @@ III. A renda desses trabalhadores é garantida por lei, independentemente do nú
 - [ ] a) I, apenas.
 - [ ] b) II, apenas.
 - [ ] c) III, apenas.
-- [ ] d) I e II, apenas.
+- [x] d) I e II, apenas.
 - [ ] e) I, II e III.
 
 ### Questão 5
@@ -99,7 +99,7 @@ Uma prática adequada de acessibilidade digital para esse portal é
 - [ ] b) desabilitar a navegação por teclado para evitar cliques acidentais.
 - [ ] c) inserir textos dentro de imagens, sem versão textual, para preservar o layout.
 - [ ] d) usar um CAPTCHA visual como única forma de verificação.
-- [ ] e) fornecer texto alternativo descritivo para imagens e legendas para vídeos.
+- [x] e) fornecer texto alternativo descritivo para imagens e legendas para vídeos.
 
 ---
 
@@ -120,7 +120,7 @@ fim para
 
 A complexidade de tempo desse algoritmo, em notação O, é
 
-- [ ] a) O(log n).
+- [x] a) O(log n).
 - [ ] b) O(n).
 - [ ] c) O(n log n).
 - [ ] d) O(n²).
@@ -134,7 +134,7 @@ Uma pilha inicialmente vazia recebe a seguinte sequência de operações:
 
 A sequência de valores desempilhados e o elemento no topo da pilha ao final são, respectivamente,
 
-- [ ] a) 1, 3, 4 e topo 5.
+- [x] a) 1, 3, 4 e topo 5.
 - [ ] b) 2, 4, 3 e topo 5.
 - [ ] c) 2, 3, 4 e topo 1.
 - [ ] d) 4, 3, 2 e topo 5.
@@ -146,7 +146,7 @@ As chaves `50, 30, 70, 20, 40, 60, 80, 35` são inseridas, nessa ordem, em uma �
 
 O percurso em **pós-ordem** dessa árvore é
 
-- [ ] a) 20, 30, 35, 40, 50, 60, 70, 80.
+- [x] a) 20, 30, 35, 40, 50, 60, 70, 80.
 - [ ] b) 50, 30, 20, 40, 35, 70, 60, 80.
 - [ ] c) 20, 35, 40, 30, 60, 80, 70, 50.
 - [ ] d) 50, 30, 70, 20, 40, 60, 80, 35.
@@ -164,7 +164,7 @@ III. Em um grafo não ponderado, a busca em largura (BFS) encontra o caminho com
 
 É correto o que se afirma em
 
-- [ ] a) I, apenas.
+- [x] a) I, apenas.
 - [ ] b) II, apenas.
 - [ ] c) I e III, apenas.
 - [ ] d) II e III, apenas.
@@ -184,7 +184,7 @@ A respeito dessas asserções, assinale a opção correta.
 
 - [ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
 - [ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
-- [ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+- [x] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
 - [ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
 - [ ] e) As asserções I e II são proposições falsas.
 
@@ -223,7 +223,7 @@ HAVING COUNT(*) > 2;
 
 O resultado da consulta é
 
-- [ ] a) duas linhas: Ana (7.25) e Carla (7.17).
+- [x] a) duas linhas: Ana (7.25) e Carla (7.17).
 - [ ] b) nenhuma linha.
 - [ ] c) três linhas: Ana (7.25), Bruno (7.0) e Carla (7.17).
 - [ ] d) duas linhas: Carla (7.17) e Diego (sem média).
@@ -239,7 +239,7 @@ Considere a relação `Pedido(num_pedido, cod_produto, data, cod_cliente, nome_c
 
 Sobre essa relação, é correto afirmar que
 
-- [ ] a) ela viola a 2FN, pois há atributos que dependem apenas de parte da chave primária.
+- [x] a) ela viola a 2FN, pois há atributos que dependem apenas de parte da chave primária.
 - [ ] b) ela está na 3FN, pois todos os atributos dependem da chave primária.
 - [ ] c) ela viola a 1FN, porque tem chave primária composta.
 - [ ] d) para chegar à 3FN basta remover o atributo `qtd`.
@@ -260,7 +260,7 @@ A anomalia descrita e a propriedade ACID violada são, respectivamente,
 - [ ] a) leitura fantasma e atomicidade.
 - [ ] b) leitura suja e consistência.
 - [ ] c) deadlock e durabilidade.
-- [ ] d) atualização perdida e isolamento.
+- [x] d) atualização perdida e isolamento.
 - [ ] e) violação de integridade referencial e consistência.
 
 ### Questão 14
