@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "5dabd1b7f484eab3",
+        "id": "a6bd814174fb8349",
         "type": "tabs",
         "children": [
           {
-            "id": "388260e9a6abe12f",
+            "id": "7123e081f0c32cf4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Correção do Simulado ENADE — Resultado e diagnóstico"
+              "title": "Nova aba"
             }
           }
         ]
@@ -201,8 +197,9 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "388260e9a6abe12f",
+  "active": "0069e0c8ce3a1c4a",
   "lastOpenFiles": [
+    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "4 - Full Notes/ENADE - assuntos mais cobrados.md.tmp.35320.50b2768ce67e",
     "4 - Full Notes/ENADE - assuntos mais cobrados.md.tmp.35320.3cd439e2cc18",
     "4 - Full Notes/ENADE - questionario de treino 3.md",
@@ -210,7 +207,6 @@
     "4 - Full Notes/Notação Big O.md",
     "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
     "4 - Full Notes/ENADE - questionario de treino 2.md",
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "3 - Indexes/ENADE.md",
     "4 - Full Notes/3.5 - Planejamentos/Sem título.md",
     "1 - Templates/Sem título.md",
@@ -235,7 +231,6 @@
     "3 - Full Notes/sedkVxmvM",
     "3 - Indexes/Programação.md",
     "2 - Indexes/Estudo.md.tmp.8808.f8721ceab51f",
-    "3 - Full Notes/Next.js - como criar o frontend de um projeto.md.tmp.8808.86a1433b552c",
     "SKILL.md",
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
     "3 - Indexes/Estudo.md",
