@@ -1,7 +1,7 @@
 
 data: 27.11.2026
 horário: 17:44
-Tags: [[Estudo]], [[Programação]]
+Tags: [[Estudo]], [[Programação]], [[ENADE]]
 
 ---
 
@@ -280,7 +280,7 @@ IV. O escopo da Sprint pode ser esclarecido e renegociado com o Product Owner, d
 - [ ] b) I e III, apenas.
 - [ ] c) II e IV, apenas.
 - [ ] d) II, III e IV, apenas.
-- [ ] e) I, II e IV, apenas.
+- [x] e) I, II e IV, apenas.
 
 ### Questão 15
 
@@ -292,7 +292,7 @@ O padrão de projeto mais adequado para essa situação é o
 - [ ] b) Singleton.
 - [ ] c) Observer.
 - [ ] d) Adapter.
-- [ ] e) Composite.
+- [x] e) Composite.
 
 ### Questão 16
 
@@ -301,7 +301,7 @@ Um campo de cadastro aceita idades inteiras de **18 a 60 anos, inclusive**. Um t
 O conjunto de valores de teste mais adequado a essa técnica é
 
 - [ ] a) 0, 30, 100.
-- [ ] b) 17, 18, 60, 61.
+- [x] b) 17, 18, 60, 61.
 - [ ] c) 18, 39, 60.
 - [ ] d) 19, 59.
 - [ ] e) −1, 0, 1.
@@ -319,7 +319,7 @@ II. o UDP não faz retransmissão de segmentos nem controle de congestionamento,
 A respeito dessas asserções, assinale a opção correta.
 
 - [ ] a) As asserções I e II são proposições verdadeiras, e a II é uma justificativa correta da I.
-- [ ] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
+- [x] b) As asserções I e II são proposições verdadeiras, mas a II não é uma justificativa correta da I.
 - [ ] c) A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
 - [ ] d) A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
 - [ ] e) As asserções I e II são proposições falsas.
@@ -330,7 +330,7 @@ Um administrador de redes recebeu o bloco `192.168.10.0/26` para um laboratório
 
 O número de endereços utilizáveis por hosts e a máscara de sub-rede correspondente são, respectivamente,
 
-- [ ] a) 64 hosts e 255.255.255.192.
+- [x] a) 64 hosts e 255.255.255.192.
 - [ ] b) 62 hosts e 255.255.255.224.
 - [ ] c) 30 hosts e 255.255.255.224.
 - [ ] d) 126 hosts e 255.255.255.128.
@@ -347,7 +347,7 @@ III. O algoritmo do banqueiro é uma técnica de detecção, aplicada somente de
 É correto o que se afirma em
 
 - [ ] a) I, apenas.
-- [ ] b) III, apenas.
+- [x] b) III, apenas.
 - [ ] c) I e II, apenas.
 - [ ] d) II e III, apenas.
 - [ ] e) I, II e III.
@@ -358,7 +358,7 @@ Considere a proposição: "Se o sistema está online, então o backup foi execut
 
 A negação lógica dessa proposição é
 
-- [ ] a) Se o sistema não está online, então o backup não foi executado.
+- [x] a) Se o sistema não está online, então o backup não foi executado.
 - [ ] b) O sistema está online e o backup não foi executado.
 - [ ] c) O sistema não está online ou o backup foi executado.
 - [ ] d) Se o backup não foi executado, então o sistema não está online.
@@ -375,7 +375,7 @@ IV. L pode ser gerada por uma gramática livre de contexto.
 
 É correto o que se afirma em
 
-- [ ] a) I e II, apenas.
+- [x] a) I e II, apenas.
 - [ ] b) I e III, apenas.
 - [ ] c) III e IV, apenas.
 - [ ] d) I, II e IV, apenas.
@@ -390,7 +390,7 @@ Sobre esse resultado, é correto afirmar que
 - [ ] a) o modelo sofre de *underfitting*, e a solução é aumentar indefinidamente a taxa de aprendizado.
 - [ ] b) o modelo generaliza bem, pois a acurácia de treino é alta.
 - [ ] c) a diferença prova que houve vazamento de dados no conjunto de validação, que deve ser descartado.
-- [ ] d) o modelo sofre de *overfitting*, e regularização, mais dados de treino ou um modelo menos complexo podem ajudar.
+- [x] d) o modelo sofre de *overfitting*, e regularização, mais dados de treino ou um modelo menos complexo podem ajudar.
 - [ ] e) deveria ser usado aprendizado não supervisionado, pois os dados têm rótulos.
 
 ### Questão 23
@@ -399,7 +399,7 @@ Sobre esse resultado, é correto afirmar que
 
 O procedimento correto de assinatura digital, nesse caso, é
 
-- [ ] a) Alice gera o hash do contrato e o cifra com a sua chave privada; Bob verifica a assinatura com a chave pública de Alice, o que garante autenticidade, integridade e não repúdio.
+- [x] a) Alice gera o hash do contrato e o cifra com a sua chave privada; Bob verifica a assinatura com a chave pública de Alice, o que garante autenticidade, integridade e não repúdio.
 - [ ] b) Alice cifra o contrato com a chave pública de Bob, o que garante o não repúdio.
 - [ ] c) Alice e Bob usam uma chave simétrica compartilhada, o que garante o não repúdio.
 - [ ] d) Bob verifica a assinatura com a chave privada de Alice.
