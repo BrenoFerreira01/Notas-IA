@@ -18,8 +18,11 @@ Resumo do que mais aparece no ENADE, com foco nos cursos de Computação (Ciênc
 
 | Parte | Questões | Peso na nota | Tipos |
 |---|---|---|---|
-| Formação Geral (FG), igual para todos os cursos | 10 (8 objetivas + 2 discursivas) | 25% | Interpretação de texto, gráficos e tabelas, atualidades |
-| Componente Específico (CE), próprio de cada área | 30 (27 objetivas + 3 discursivas) | 75% | Situações-problema, estudos de caso, código/pseudocódigo |
+| Formação Geral (FG), igual para todos os cursos | 15 objetivas | 25% | Interpretação de texto, gráficos e tabelas, atualidades |
+| Componente Específico (CE), próprio de cada área | 31 (30 objetivas + 1 discursiva) | 75% | Situações-problema, estudos de caso, código/pseudocódigo |
+
+> [!info] Formato atualizado (ENADE 2026, bacharelados)
+> São 46 questões: 45 objetivas e 1 discursiva. Até 2023 a prova tinha 40 questões (10 de FG, sendo 2 discursivas, e 30 de CE, sendo 3 discursivas), então as provas antigas trazem mais discursivas que a atual. Confira sempre o edital da sua edição. Fonte: [Manual Enade 2026 (UFAPE)](https://ufape.edu.br/sites/default/files/arquivos/Manual%20Enade%202026.pdf).
 
 Formatos de questão objetiva que se repetem:
 
@@ -28,7 +31,7 @@ Formatos de questão objetiva que se repetem:
 3. **Asserção-razão**: "I. ... PORQUE II. ...". Você decide se cada uma é verdadeira e se a II justifica a I.
 4. **Interpretação**: texto-base, gráfico, tabela, charge ou trecho de código antes da pergunta.
 
-As discursivas pedem um texto curto (cerca de 15 linhas) que trate de **todos** os itens do enunciado (a, b, c...). Deixar um item de fora é o que mais tira pontos.
+A discursiva pede um texto curto (cerca de 15 a 20 linhas) que trate de **todos** os itens do enunciado (a, b, c...). Deixar um item de fora é o que mais tira pontos.
 
 ---
 
@@ -119,7 +122,7 @@ Um estudo sobre as provas de Engenharia de Computação de 2014, 2017 e 2019 viu
 3. **Priorize os assuntos 🔴 e 🟠**, que somam a maior parte das questões do CE.
 4. **Treine asserção-razão**: primeiro julgue cada asserção sozinha, depois veja se a II explica a I.
 5. **Treine as discursivas escrevendo de verdade**: responda todos os itens, com começo, meio e fim.
-6. **Controle o tempo**: são 4 horas para 40 questões, cerca de 5 minutos por questão, com sobra para as discursivas.
+6. **Controle o tempo**: são 4 horas para 46 questões, cerca de 4 minutos por objetiva, deixando uns 30 minutos para a discursiva.
 
 ---
 
