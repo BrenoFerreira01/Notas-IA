@@ -30,7 +30,7 @@ III. Por ser uma tecnologia automatizada, o sistema é necessariamente neutro e 
 
 - [ ] a) I, apenas.
 - [ ] b) II e III, apenas.
-- [ ] c) I e II, apenas.
+- [x] c) I e II, apenas.
 - [ ] d) I e III, apenas.
 - [ ] e) I, II e III.
 

@@ -58,9 +58,13 @@ Variações em pontos percentuais:
 
 O crescimento relativo da região B foi:
 
+<<<<<<< HEAD
+\[\frac{77-55}{55}\times 100 = 40\%\]
+=======
 \[
 \frac{77-55}{55}\times 100 = 40\%
 \]
+>>>>>>> origin/main
 
 Logo, a alternativa correta é **B**. A região B teve crescimento relativo de 40%. A região B também teve o maior aumento em pontos percentuais.
 
