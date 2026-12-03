@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e2e952e6c0ffaa43",
+        "id": "00f64f33c80897fb",
         "type": "tabs",
         "children": [
           {
-            "id": "799fc7ffe9d1479e",
+            "id": "c0599d0704192536",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -157,12 +157,27 @@
               "icon": "lucide-archive",
               "title": "Todas as propriedades"
             }
+          },
+          {
+            "id": "ecab527441c02506",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 437.5
+    "width": 409.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -176,12 +191,12 @@
       "bases:Criar nova base": false,
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "zk-prefixer:Criar nova nota única": false
+      "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "799fc7ffe9d1479e",
+  "active": "06c1697347137519",
   "lastOpenFiles": [
+    "4 - Full Notes/4.5 - Planejamentos/ZMenuP5R-1.04-port/docs/superpowers/plans/2026-11-18-zmenu-p5r-104.md",
     "4 - Full Notes/Next.js/Next.js - como criar o frontend de um projeto.md",
     "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
     "4 - Full Notes/Notação Big O.md",
@@ -217,7 +232,6 @@
     "3 - Full Notes/sed5OajKV",
     "3 - Full Notes/sedQQhNcO",
     "3 - Indexes/Programação.md",
-    "SKILL.md",
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
     "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
     "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
