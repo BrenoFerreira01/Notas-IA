@@ -4,22 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "5dabd1b7f484eab3",
+        "id": "32e573dee4f0225d",
         "type": "tabs",
         "children": [
           {
-            "id": "388260e9a6abe12f",
+            "id": "c9f970cca7ef3d1a",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
-                "aFile": ".obsidian/community-plugins.json",
-                "bFile": ".obsidian/community-plugins.json",
-                "aRef": "HEAD",
-                "bRef": ""
+                "aFile": "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+                "bFile": "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+                "aRef": ""
               },
               "icon": "diff",
-              "title": "Diff: community-plugins.json  (Index)"
+              "title": "Diff: Correção do Simulado ENADE — Resultado e diagnóstico  (Working Tree)"
             }
           }
         ]
@@ -192,20 +191,22 @@
     "hiddenItems": {
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
+      "bases:Criar nova base": false,
       "canvas:Criar novo canvas": false,
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-importer:Importar notas": false,
-      "omnisearch:Omnisearch": false
+      "omnisearch:Omnisearch": false,
+      "code-space:Abrir o painel do Code Space": false
     }
   },
-  "active": "388260e9a6abe12f",
+  "active": "c9f970cca7ef3d1a",
   "lastOpenFiles": [
     "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
+    "4 - Full Notes/ENADE - assuntos mais cobrados.md",
     "4 - Full Notes/ENADE - assuntos mais cobrados.md.tmp.35320.50b2768ce67e",
     "4 - Full Notes/ENADE - assuntos mais cobrados.md.tmp.35320.3cd439e2cc18",
     "4 - Full Notes/ENADE - questionario de treino 3.md",
@@ -240,7 +241,6 @@
     "2 - Indexes/Estudo.md.tmp.8808.f8721ceab51f",
     "SKILL.md",
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
-    "3 - Indexes/Estudo.md",
     "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
     "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
     "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png",
