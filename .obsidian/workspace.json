@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "029feb301d7b6b7d",
+        "id": "6675dda52dda488c",
         "type": "tabs",
         "children": [
           {
-            "id": "3ccbf764b929a7d2",
+            "id": "4bea9c439107b4ea",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
-              "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
-              },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
             }
           }
         ]
@@ -202,7 +198,7 @@
       "code-space:Abrir o painel do Code Space": false
     }
   },
-  "active": "3ccbf764b929a7d2",
+  "active": "0069e0c8ce3a1c4a",
   "lastOpenFiles": [
     "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
