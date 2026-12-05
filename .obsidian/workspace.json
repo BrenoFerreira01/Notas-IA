@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ad319594103925e1",
+        "id": "8eaaf5c778920393",
         "type": "tabs",
         "children": [
           {
-            "id": "b1bee919d397ac88",
+            "id": "16a43d75e28b4a44",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
-                "mode": "source",
-                "source": false
+                "aFile": "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
+                "bFile": "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Correção do Simulado ENADE — Resultado e diagnóstico 1"
+              "icon": "diff",
+              "title": "Diff: Sobre o medo de procurar emprego e nn ser bom o suficiente (2)  (Working Tree)"
             }
           }
         ]
@@ -198,8 +198,19 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "b1bee919d397ac88",
+  "active": "0069e0c8ce3a1c4a",
   "lastOpenFiles": [
+    "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
+    "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
+    "4 - Full Notes/Egofobia/Plano personalizado pra ansiedade e medo de trabalhar.md",
+    "4 - Full Notes/Egofobia/Plano Personalizado Medo de Ser Incapaz, Ansiedade e Evitação.md",
+    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
+    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
+    "4 - Full Notes/ENADE - questionário de treino.md",
+    "4 - Full Notes/ENADE - questionario de treino 2.md",
+    "4 - Full Notes/ENADE - questionario de treino 3.md",
+    "4 - Full Notes/ENADE - assuntos mais cobrados.md",
     "4 - Full Notes/4.5 - Planejamentos/ZMenuP5R-1.04-port/docs/superpowers/plans/2026-11-24-zmenu-reloaded-native-mod.md",
     "4 - Full Notes/4.5 - Planejamentos/ZMenuP5R-1.04-port/docs/superpowers/plans/2026-11-18-zmenu-p5r-104.md",
     "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py",
@@ -216,26 +227,15 @@
     "4 - Full Notes/Next.js/Next.js - como criar o frontend de um projeto.md",
     "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
     "4 - Full Notes/Notação Big O.md",
-    "4 - Full Notes/ENADE - assuntos mais cobrados.md",
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
     "Sem título.md",
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "4 - Full Notes/Pesquisar certificados gratuitos.md",
-    "4 - Full Notes/ENADE - questionario de treino 3.md",
-    "4 - Full Notes/ENADE - questionario de treino 2.md",
     "3 - Indexes/ENADE.md",
     "4 - Full Notes/3.5 - Planejamentos/Sem título.md",
     "1 - Templates/Sem título.md",
-    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
     "1 - Comandos e Instruções/Snippets Commands.md",
     "4 - Full Notes/4.5 - Planejamentos/Nublue/backend-implementation-plan.md",
     "4 - Full Notes/4.5 - Planejamentos/Nublue/planejamento_curso_cruzadinhas_matematicas.md",
     "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue - Backlog.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue, funcionamento antigo e novo.md",
-    "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",
-    "README.md",
-    "4 - Full Notes/Next.js/Next.js - como criar o backend de um projeto.md",
-    "4 - Full Notes/Next.js/Next.js - como usar o básico.md",
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
     "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
     "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",

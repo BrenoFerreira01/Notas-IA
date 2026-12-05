@@ -1,11 +1,12 @@
 
 data: 29.11.2026
 horário: 09:38
-Tags: 
+Tags: [[Estudo]], [[ENADE]], [[Programação]]
 
 ---
 
-**Base:** arquivo “ENADE - questionário de treino.md”, enviado pelo estudante.  
+**Base:** arquivo “ENADE - questionário de treino.md”, enviado pelo estudante. 
+
 **Escopo:** 23 questões objetivas. As 3 discursivas estavam sem respostas preenchidas e, por isso, não receberam nota.
 
 > **Nota metodológica:** a nota abaixo é uma conversão proporcional do desempenho nas questões objetivas. Não é uma nota oficial do ENADE, cuja metodologia de cálculo é própria.
@@ -58,13 +59,7 @@ Variações em pontos percentuais:
 
 O crescimento relativo da região B foi:
 
-<<<<<<< HEAD
 \[\frac{77-55}{55}\times 100 = 40\%\]
-=======
-\[
-\frac{77-55}{55}\times 100 = 40\%
-\]
->>>>>>> origin/main
 
 Logo, a alternativa correta é **B**. A região B teve crescimento relativo de 40%. A região B também teve o maior aumento em pontos percentuais.
 
