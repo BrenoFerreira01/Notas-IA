@@ -1,3 +1,4 @@
+- [[Concursos de TI em Belém e Ananindeua - como procurar provas e estudar]]
 - [[ENADE - assuntos mais cobrados]]
 - [[ENADE - questionário de treino]]
 - [[ENADE - questionario de treino 2]]
@@ -9,3 +10,4 @@
 - [[Notação Big O]]
 - [[Pesquisar certificados gratuitos]]
 - [[Projetos para enriquecer meu portfólio de programação]]
+- [[Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV]]
