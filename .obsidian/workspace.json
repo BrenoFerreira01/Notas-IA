@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "eb1708ab77ac7752",
+        "id": "4fb8fe4a961c73ea",
         "type": "tabs",
         "children": [
           {
-            "id": "3dca7599602bc0a3",
+            "id": "09d47462604da1aa",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -185,20 +185,20 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "code-space:Abrir o painel do Code Space": false,
+      "omnisearch:Omnisearch": false,
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
-      "canvas:Criar novo canvas": false,
-      "daily-notes:Abrir a nota de hoje": false,
-      "templates:Inserir modelo": false,
-      "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false,
       "obsidian-git:Open Git source control": false,
+      "canvas:Criar novo canvas": false,
+      "bases:Criar nova base": false,
       "obsidian-importer:Importar notas": false,
-      "omnisearch:Omnisearch": false
+      "templates:Inserir modelo": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "code-space:Abrir o painel do Code Space": false,
+      "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "0069e0c8ce3a1c4a",
+  "active": "09d47462604da1aa",
   "lastOpenFiles": [
     "4 - Full Notes/Roadmap de Ciência da Computação.md",
     "4 - Full Notes/Notação Big O.md",
