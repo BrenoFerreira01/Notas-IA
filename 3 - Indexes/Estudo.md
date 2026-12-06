@@ -10,3 +10,4 @@
 - [[Notação Big O]]
 - [[Pesquisar certificados gratuitos]]
 - [[Projetos para enriquecer meu portfólio de programação]]
+- [[Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV]]

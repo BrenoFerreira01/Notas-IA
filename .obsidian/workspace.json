@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f22728a98fd8dd05",
+        "id": "ad6d56cf20255a6f",
         "type": "tabs",
         "children": [
           {
-            "id": "7f8c2dc3b4b78f75",
+            "id": "f8035499c83f7c65",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV"
             }
           }
         ]
@@ -194,22 +198,27 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "7f8c2dc3b4b78f75",
+  "active": "f8035499c83f7c65",
   "lastOpenFiles": [
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+    "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+    "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
     "4 - Full Notes/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+    "4 - Full Notes/Concurso Público",
+    "4 - Full Notes/Nova pasta",
+    "4 - Full Notes/ENADE",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
     "3 - Indexes/Concursos Públicos.md",
     "skills-lock.json",
     "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
     "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
     "4 - Full Notes/Egofobia/Plano personalizado pra ansiedade e medo de trabalhar.md",
     "4 - Full Notes/Egofobia/Plano Personalizado Medo de Ser Incapaz, Ansiedade e Evitação.md",
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
-    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
-    "4 - Full Notes/ENADE - questionário de treino.md",
-    "4 - Full Notes/ENADE - questionario de treino 2.md",
-    "4 - Full Notes/ENADE - questionario de treino 3.md",
-    "4 - Full Notes/ENADE - assuntos mais cobrados.md",
+    "4 - Full Notes/ENADE/ENADE - questionário de treino.md",
+    "4 - Full Notes/ENADE/ENADE - questionario de treino 2.md",
+    "4 - Full Notes/ENADE/ENADE - questionario de treino 3.md",
+    "4 - Full Notes/ENADE/ENADE - assuntos mais cobrados.md",
     "4 - Full Notes/4.5 - Planejamentos/ZMenuP5R-1.04-port/docs/superpowers/plans/2026-11-24-zmenu-reloaded-native-mod.md",
     "4 - Full Notes/4.5 - Planejamentos/ZMenuP5R-1.04-port/docs/superpowers/plans/2026-11-18-zmenu-p5r-104.md",
     "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py",
@@ -218,9 +227,6 @@
     "5 - Temp Notes/ZMenuP5R-1.04-port/fix_quickintro.py",
     "5 - Temp Notes/ZMenuP5R-1.04-port/fix_quickintro.py.tmp.10268.919c191d833a",
     "5 - Temp Notes/ZMenuP5R-1.04-port/log13.py",
-    "5 - Temp Notes/ZMenuP5R-1.04-port/log13.py.tmp.26252.3a9043ea6fc6",
-    "5 - Temp Notes/ZMenuP5R-1.04-port/log12.py",
-    "5 - Temp Notes/ZMenuP5R-1.04-port/log12.py.tmp.26252.f9d9801f4d27",
     "1 - Comandos e Instruções/Claude Obsidian.md",
     "4 - Full Notes/Next.js/Next.js - como criar o frontend de um projeto.md",
     "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
@@ -230,8 +236,6 @@
     "3 - Indexes/ENADE.md",
     "4 - Full Notes/3.5 - Planejamentos/Sem título.md",
     "1 - Templates/Sem título.md",
-    "1 - Comandos e Instruções/Snippets Commands.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/backend-implementation-plan.md",
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
     "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
     "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
