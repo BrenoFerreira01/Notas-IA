@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e73f1da9f87cd084",
+        "id": "15925cd199e5aa0a",
         "type": "tabs",
         "children": [
           {
-            "id": "999f85c79e7f8273",
+            "id": "5710e4ccb1c8e002",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
+              "type": "split-diff-view",
+              "state": {
+                "aFile": "3 - Indexes/Programação.md",
+                "bFile": "3 - Indexes/Programação.md",
+                "aRef": ""
+              },
+              "icon": "diff",
+              "title": "Diff: Programação  (Working Tree)"
             }
           }
         ]
