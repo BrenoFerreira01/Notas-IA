@@ -10,4 +10,5 @@
 - [[Notação Big O]]
 - [[Pesquisar certificados gratuitos]]
 - [[Projetos para enriquecer meu portfólio de programação]]
+- [[RSI - como usar o indicador]]
 - [[Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV]]
