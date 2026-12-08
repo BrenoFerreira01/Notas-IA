@@ -4,21 +4,38 @@
     "type": "split",
     "children": [
       {
+<<<<<<< HEAD
         "id": "15925cd199e5aa0a",
         "type": "tabs",
         "children": [
           {
             "id": "5710e4ccb1c8e002",
+=======
+        "id": "fb13e6fd7f9849e6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "137ac120fe7c54e5",
+>>>>>>> origin/main
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
               "state": {
+<<<<<<< HEAD
                 "aFile": "3 - Indexes/Programação.md",
                 "bFile": "3 - Indexes/Programação.md",
                 "aRef": ""
               },
               "icon": "diff",
               "title": "Diff: Programação  (Working Tree)"
+=======
+                "file": "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Concursos de TI em Belém e Ananindeua - como procurar provas e estudar"
+>>>>>>> origin/main
             }
           }
         ]
@@ -185,7 +202,11 @@
       }
     ],
     "direction": "horizontal",
+<<<<<<< HEAD
     "width": 300
+=======
+    "width": 358.5
+>>>>>>> origin/main
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,6 +217,7 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
+<<<<<<< HEAD
       "obsidian-git:Open Git source control": false,
       "obsidian-importer:Importar notas": false,
       "omnisearch:Omnisearch": false,
@@ -227,8 +249,47 @@
     "4 - Full Notes/Concurso Público",
     "3 - Indexes/Concursos Públicos.md",
     "4 - Full Notes/Roadmap de Ciência da Computação.md",
+=======
+      "agent-client:Open agent client": false,
+      "obsidian-kanban:Create new board": false
+    }
+  },
+  "active": "137ac120fe7c54e5",
+  "lastOpenFiles": [
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/Pesquisa - certificados gratuitos.md",
+    "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
+    "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
+    "3 - Indexes/Programação.md",
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.canvas",
+    "Sem título.base",
+    "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
+    "4 - Full Notes/RSI - como usar o indicador.md",
+    "4 - Full Notes/Notação Big O.md",
+    "README.md",
+    "4 - Full Notes/Roadmap de Ciência da Computação.md",
+    "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+    "3 - Indexes/Carreira.md",
+    "4 - Full Notes/08.12.2026.md",
+    "skills-lock.json",
+    "4 - Full Notes/Egofobia/Ergofobia 1.md",
+    "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
+    "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",
+    "Sem título.md",
+    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
+    "4 - Full Notes/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+    "4 - Full Notes/Concurso Público",
+    "4 - Full Notes/Nova pasta",
+    "4 - Full Notes/ENADE",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+    "3 - Indexes/Concursos Públicos.md",
+    "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
+>>>>>>> origin/main
     "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
     "4 - Full Notes/Egofobia/Plano Personalizado Medo de Ser Incapaz, Ansiedade e Evitação.md",
+<<<<<<< HEAD
     "4 - Full Notes/Egofobia/Plano personalizado pra ansiedade e medo de trabalhar.md",
     "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
     "4 - Full Notes/Egofobia",
@@ -240,6 +301,12 @@
     "4 - Full Notes/ENADE - questionario de treino 3.md.tmp.35320.214f1a4d3156",
     "1 - Comandos e Instruções",
     "4 - Full Notes/4.5 - Planejamentos/Nublue",
+=======
+    "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py.tmp.26252.87bba57c10a7",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py.tmp.10268.fb57432afcb4",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/fix_quickintro.py",
+>>>>>>> origin/main
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
     "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
     "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
