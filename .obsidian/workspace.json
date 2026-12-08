@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "6675dda52dda488c",
+        "id": "e73f1da9f87cd084",
         "type": "tabs",
         "children": [
           {
-            "id": "4bea9c439107b4ea",
+            "id": "999f85c79e7f8273",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3 - Indexes/Estudo.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Estudo"
+              "title": "Nova aba"
             }
           }
         ]
@@ -198,11 +194,10 @@
       "command-palette:Abrir paleta de comandos": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-importer:Importar notas": false,
-      "omnisearch:Omnisearch": false,
-      "code-space:Abrir o painel do Code Space": false
+      "omnisearch:Omnisearch": false
     }
   },
-  "active": "4bea9c439107b4ea",
+  "active": "0069e0c8ce3a1c4a",
   "lastOpenFiles": [
     "3 - Indexes/Estudo.md",
     "skills-lock.json",
