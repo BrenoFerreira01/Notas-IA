@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "839be874093fec98",
+        "id": "fb13e6fd7f9849e6",
         "type": "tabs",
         "children": [
           {
-            "id": "cab8634798288529",
+            "id": "137ac120fe7c54e5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Concursos de TI em Belém e Ananindeua - como procurar provas e estudar"
             }
           }
         ]
@@ -196,15 +200,17 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "0069e0c8ce3a1c4a",
+  "active": "137ac120fe7c54e5",
   "lastOpenFiles": [
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/Pesquisa - certificados gratuitos.md",
+    "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
+    "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
+    "3 - Indexes/Programação.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.canvas",
     "Sem título.base",
     "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
-    "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
-    "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
     "4 - Full Notes/RSI - como usar o indicador.md",
     "4 - Full Notes/Notação Big O.md",
     "README.md",
@@ -213,7 +219,6 @@
     "3 - Indexes/Carreira.md",
     "4 - Full Notes/08.12.2026.md",
     "skills-lock.json",
-    "4 - Full Notes/Pesquisar certificados gratuitos.md",
     "4 - Full Notes/Egofobia/Ergofobia 1.md",
     "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
     "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",

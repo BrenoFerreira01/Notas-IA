@@ -11,7 +11,7 @@
 - [[Notação Big O]]
 - [[Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn]]
 - [[Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web]]
-- [[Pesquisar certificados gratuitos]]
+- [[Pesquisa - certificados gratuitos]]
 - [[Projetos para enriquecer meu portfólio de programação]]
 - [[Roadmap para uma boa vaga de desenvolvedor web]]
 - [[RSI - como usar o indicador]]
