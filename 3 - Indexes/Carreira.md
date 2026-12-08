@@ -1,0 +1,4 @@
+- [[Kanban - Roadmap para uma boa vaga de desenvolvedor web]]
+- [[Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn]]
+- [[Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web]]
+- [[Roadmap para uma boa vaga de desenvolvedor web]]
