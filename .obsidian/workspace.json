@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "fb13e6fd7f9849e6",
+        "id": "3d89d36799797c64",
         "type": "tabs",
         "children": [
           {
-            "id": "137ac120fe7c54e5",
+            "id": "ff3bcda7ddd0c05d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Concursos de TI em Belém e Ananindeua - como procurar provas e estudar"
+              "title": "Nova aba"
             }
           }
         ]
@@ -196,26 +192,27 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "agent-client:Open agent client": false,
-      "obsidian-kanban:Create new board": false
+      "obsidian-kanban:Create new board": false,
+      "iconic:Open rulebook": true
     }
   },
-  "active": "137ac120fe7c54e5",
+  "active": "06c1697347137519",
   "lastOpenFiles": [
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
+    "Untitled Kanban.md",
+    "4 - Full Notes/RSI - como usar o indicador.md",
+    "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
     "4 - Full Notes/Pesquisa - certificados gratuitos.md",
     "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
     "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
     "3 - Indexes/Programação.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.canvas",
     "Sem título.base",
-    "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
-    "4 - Full Notes/RSI - como usar o indicador.md",
     "4 - Full Notes/Notação Big O.md",
     "README.md",
     "4 - Full Notes/Roadmap de Ciência da Computação.md",
-    "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
     "3 - Indexes/Carreira.md",
     "4 - Full Notes/08.12.2026.md",
     "skills-lock.json",
@@ -234,7 +231,6 @@
     "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
     "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
     "4 - Full Notes/Egofobia/Plano personalizado pra ansiedade e medo de trabalhar.md",
-    "4 - Full Notes/Egofobia/Plano Personalizado Medo de Ser Incapaz, Ansiedade e Evitação.md",
     "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py",
     "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py.tmp.26252.87bba57c10a7",
     "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py.tmp.10268.fb57432afcb4",
