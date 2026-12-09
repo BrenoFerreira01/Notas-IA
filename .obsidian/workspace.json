@@ -4,6 +4,7 @@
     "type": "split",
     "children": [
       {
+<<<<<<< HEAD
         "id": "47792fc301d7c229",
         "type": "tabs",
         "children": [
@@ -15,6 +16,23 @@
               "state": {},
               "icon": "lucide-file",
               "title": "Nova aba"
+=======
+        "id": "813f4b1c05df1cef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "851ce02114b1773e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV"
+>>>>>>> origin/main
             }
           }
         ]
@@ -185,6 +203,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+<<<<<<< HEAD
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
       "bases:Criar nova base": false,
@@ -197,16 +216,41 @@
       "omnisearch:Omnisearch": false,
       "code-space:Abrir o painel do Code Space": false,
       "obsidian-kanban:Create new board": false
+=======
+      "omnisearch:Omnisearch": false,
+      "graph:Abrir visualização em gráfico": false,
+      "obsidian-kanban:Create new board": false,
+      "iconic:Open rulebook": false,
+      "switcher:Abrir a troca rápida": false,
+      "obsidian-git:Open Git source control": false,
+      "canvas:Criar novo canvas": false,
+      "bases:Criar nova base": false,
+      "obsidian-importer:Importar notas": false,
+      "templates:Inserir modelo": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "code-space:Abrir o painel do Code Space": false,
+      "command-palette:Abrir paleta de comandos": false
+>>>>>>> origin/main
     }
   },
-  "active": "0069e0c8ce3a1c4a",
+  "active": "851ce02114b1773e",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "3 - Indexes/Estudo.md",
+=======
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",
+    "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue, funcionamento antigo e novo.md",
+    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue - Backlog.md",
+    "4 - Full Notes/4.5 - Planejamentos/Nublue/backend-implementation-plan.md",
+>>>>>>> origin/main
     "4 - Full Notes/RSI - como usar o indicador.md",
     "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
     "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
     "4 - Full Notes/Pesquisa - certificados gratuitos.md",
     "4 - Full Notes/Egofobia/Ergofobia 1.md",
+<<<<<<< HEAD
     "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
@@ -217,11 +261,19 @@
     "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico.md",
     "4 - Full Notes/ENADE/ENADE - assuntos mais cobrados.md",
     "4 - Full Notes/ENADE/ENADE - questionario de treino 2.md",
+=======
+    "4 - Full Notes/ENADE/ENADE - questionário de treino.md",
+    "4 - Full Notes/ENADE/ENADE - questionario de treino 3.md",
+    "4 - Full Notes/ENADE/ENADE - questionario de treino 2.md",
+    "4 - Full Notes/ENADE/ENADE - assuntos mais cobrados.md",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+>>>>>>> origin/main
     "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
     "4 - Full Notes/ENADE",
     "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
     "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
     "4 - Full Notes/Concurso Público",
+<<<<<<< HEAD
     "3 - Indexes/Concursos Públicos.md",
     "4 - Full Notes/Roadmap de Ciência da Computação.md",
     "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
@@ -243,7 +295,29 @@
     "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png",
     "4 - Full Notes/4.1 imagens/Plataforma de gerenciamento de tarefas (Trello simplificado).png",
     "4 - Full Notes/4.1 imagens/Sistema de controle de estoque e vendas.png",
+=======
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
+    "3 - Indexes/Concursos Públicos.md",
+    "3 - Indexes/Carreira.md",
+    "4 - Full Notes/Roadmap de Ciência da Computação.md",
+    "4 - Full Notes/Notação Big O.md",
+    "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
+    "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
+    "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
+    "4 - Full Notes/Egofobia",
+    "4 - Full Notes/Next.js",
+    "4 - Full Notes/4.5 - Planejamentos/Nublue",
+    "4 - Full Notes/4.5 - Planejamentos",
+>>>>>>> origin/main
     "4 - Full Notes/4.1 imagens/Sistema de gestão financeira pessoal.png",
-    "Pasted image 20261119094711.png"
+    "4 - Full Notes/4.1 imagens/Sistema de controle de estoque e vendas.png",
+    "4 - Full Notes/4.1 imagens/Plataforma de gerenciamento de tarefas (Trello simplificado).png",
+    "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png",
+    "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
+    "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
+    "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
+    "4 - Full Notes/4.1 imagens",
+    "4 - Full Notes",
+    "3 - Indexes"
   ]
 }

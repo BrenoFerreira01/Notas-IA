@@ -1,5 +1,6 @@
 {
   "alwaysUpdateLinks": true,
   "livePreview": true,
-  "defaultViewMode": "preview"
+  "defaultViewMode": "preview",
+  "vimMode": false
 }

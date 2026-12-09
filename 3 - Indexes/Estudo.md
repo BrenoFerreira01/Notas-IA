@@ -15,6 +15,11 @@
 - [[Projetos para enriquecer meu portfólio de programação]]
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+- [[Roadmap para uma boa vaga de desenvolvedor web]]
+- [[RSI - como usar o indicador]]
+>>>>>>> origin/main
 =======
 - [[Roadmap para uma boa vaga de desenvolvedor web]]
 - [[RSI - como usar o indicador]]

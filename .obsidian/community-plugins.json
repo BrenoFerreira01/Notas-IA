@@ -3,5 +3,11 @@
   "obsidian-importer",
   "omnisearch",
   "code-space",
+<<<<<<< HEAD
   "obsidian-kanban"
+=======
+  "obsidian-kanban",
+  "obsidian-custom-frames",
+  "iconic"
+>>>>>>> origin/main
 ]
