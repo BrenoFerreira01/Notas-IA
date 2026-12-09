@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "4fb8fe4a961c73ea",
+        "id": "3d89d36799797c64",
         "type": "tabs",
         "children": [
           {
-            "id": "09d47462604da1aa",
+            "id": "ff3bcda7ddd0c05d",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -90,12 +90,35 @@
         "type": "tabs",
         "children": [
           {
+            "id": "0069e0c8ce3a1c4a",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "371736b504338fc7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          },
+          {
             "id": "5dfa48c629281943",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3 - Full Notes/Snippets Commands.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,27 +137,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3 - Full Notes/Snippets Commands.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
               "title": "Links de saída"
-            }
-          },
-          {
-            "id": "e47c43975f44e224",
-            "type": "leaf",
-            "state": {
-              "type": "tag",
-              "state": {
-                "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-tags",
-              "title": "Etiquetas"
             }
           },
           {
@@ -152,96 +159,89 @@
             }
           },
           {
-            "id": "371736b504338fc7",
+            "id": "ecab527441c02506",
             "type": "leaf",
             "state": {
-              "type": "outline",
+              "type": "tag",
               "state": {
-                "file": "3 - Full Notes/Snippets Commands.md",
-                "followCursor": false,
+                "sortOrder": "frequency",
+                "useHierarchy": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
-              "icon": "lucide-list",
-              "title": "Sumário"
-            }
-          },
-          {
-            "id": "0069e0c8ce3a1c4a",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 358.5
   },
   "left-ribbon": {
     "hiddenItems": {
       "omnisearch:Omnisearch": false,
-      "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
+      "switcher:Abrir a troca rápida": false,
       "obsidian-git:Open Git source control": false,
+      "obsidian-importer:Importar notas": false,
+      "code-space:Abrir o painel do Code Space": false,
       "canvas:Criar novo canvas": false,
       "bases:Criar nova base": false,
-      "obsidian-importer:Importar notas": false,
-      "templates:Inserir modelo": false,
       "daily-notes:Abrir a nota de hoje": false,
-      "code-space:Abrir o painel do Code Space": false,
-      "command-palette:Abrir paleta de comandos": false
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "obsidian-kanban:Create new board": false,
+      "iconic:Open rulebook": true
     }
   },
-  "active": "09d47462604da1aa",
+  "active": "06c1697347137519",
   "lastOpenFiles": [
-    "4 - Full Notes/Roadmap de Ciência da Computação.md",
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
+    "Untitled Kanban.md",
+    "4 - Full Notes/RSI - como usar o indicador.md",
+    "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
+    "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+    "4 - Full Notes/Pesquisa - certificados gratuitos.md",
+    "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
+    "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
+    "3 - Indexes/Programação.md",
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.canvas",
+    "Sem título.base",
+    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
     "4 - Full Notes/Notação Big O.md",
-    "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
+    "README.md",
+    "4 - Full Notes/Roadmap de Ciência da Computação.md",
+    "3 - Indexes/Carreira.md",
+    "4 - Full Notes/08.12.2026.md",
+    "skills-lock.json",
+    "4 - Full Notes/Egofobia/Ergofobia 1.md",
+    "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
+    "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",
+    "Sem título.md",
+    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
+    "4 - Full Notes/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
+    "4 - Full Notes/Concurso Público",
+    "4 - Full Notes/Nova pasta",
+    "4 - Full Notes/ENADE",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
+    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico.md",
+    "3 - Indexes/Concursos Públicos.md",
     "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
     "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
     "4 - Full Notes/Egofobia/Plano personalizado pra ansiedade e medo de trabalhar.md",
-    "4 - Full Notes/Egofobia/Plano Personalizado Medo de Ser Incapaz, Ansiedade e Evitação.md",
-    "4 - Full Notes/Egofobia",
-    "4 - Full Notes/ENADE - questionario de treino 3.md",
-    "4 - Full Notes/ENADE - questionario de treino 2.md",
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico.md",
-    "4 - Full Notes/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
-    "3 - Indexes/ENADE.md",
-    "4 - Full Notes/ENADE - questionário de treino.md",
-    "4 - Full Notes/ENADE - assuntos mais cobrados.md",
-    "3 - Full Notes/Atividade Final - DevOps na Prática.md",
-    "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",
-    "4 - Full Notes/Pesquisar certificados gratuitos.md",
-    "4 - Full Notes/Next.js/Next.js - como usar o básico.md",
-    "4 - Full Notes/Next.js/Next.js - como criar o frontend de um projeto.md",
-    "4 - Full Notes/Next.js/Next.js - como criar o backend de um projeto.md",
-    "4 - Full Notes/Next.js",
-    "4 - Full Notes/Atividade Final - DevOps na Prática.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/planejamento_curso_cruzadinhas_matematicas.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/backend-implementation-plan.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue, funcionamento antigo e novo.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue - Backlog.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue",
-    "4 - Full Notes/4.5 - Planejamentos",
-    "4 - Full Notes/4.1 imagens/Sistema de gestão financeira pessoal.png",
-    "4 - Full Notes/4.1 imagens/Sistema de controle de estoque e vendas.png",
-    "4 - Full Notes/4.1 imagens/Plataforma de gerenciamento de tarefas (Trello simplificado).png",
-    "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png",
-    "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
-    "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py.tmp.26252.87bba57c10a7",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/log14.py.tmp.10268.fb57432afcb4",
+    "5 - Temp Notes/ZMenuP5R-1.04-port/fix_quickintro.py",
     "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
-    "4 - Full Notes/4.1 imagens",
-    "4 - Full Notes",
-    "3 - Indexes/Programação.md",
-    "3 - Indexes",
-    "2 - Templates",
-    "1 - Comandos e Instruções",
-    "4 - Temp Notes"
+    "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
+    "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
+    "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png",
+    "4 - Full Notes/4.1 imagens/Plataforma de gerenciamento de tarefas (Trello simplificado).png",
+    "4 - Full Notes/4.1 imagens/Sistema de controle de estoque e vendas.png",
+    "4 - Full Notes/4.1 imagens/Sistema de gestão financeira pessoal.png",
+    "Pasted image 20261119094711.png"
   ]
 }
