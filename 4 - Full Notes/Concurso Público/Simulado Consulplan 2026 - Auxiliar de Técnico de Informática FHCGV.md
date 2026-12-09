@@ -50,14 +50,14 @@ Leia o texto para responder à questão 1.
 
 - [ ] A) substituir os arquivos antigos sem conferência.  
 - [ ] B) evitar que os usuários tivessem acesso às estações.  
-- [ ] C) verificar os arquivos transferidos antes de liberar os computadores.  
+- [x] C) verificar os arquivos transferidos antes de liberar os computadores.  
 - [ ] D) reduzir a quantidade de equipamentos instalados.  
 - [ ] E) eliminar a necessidade de registrar o trabalho.
 
 **2.** Na frase “O hospital reservou uma janela de manutenção para atualizar os servidores”, a palavra “janela” significa:
 
 - [ ] A) abertura física na parede do setor de informática.  
-- [ ] B) intervalo de tempo reservado para uma atividade.  
+- [x] B) intervalo de tempo reservado para uma atividade.  
 - [ ] C) tela principal do sistema operacional.  
 - [ ] D) programa usado para administrar as tarefas.  
 - [ ] E) peça de proteção instalada no servidor.
@@ -65,7 +65,7 @@ Leia o texto para responder à questão 1.
 **3.** Em “O servidor recusou-se a conversar com o terminal”, ocorre:
 
 - [ ] A) eufemismo.  
-- [ ] B) hipérbole.  
+- [x] B) hipérbole.  
 - [ ] C) comparação explícita.  
 - [ ] D) personificação.  
 - [ ] E) antítese.
@@ -76,7 +76,7 @@ Leia o trecho para responder à questão 4.
 
 **4.** A expressão “Essa conferência” retoma:
 
-- [ ] A) a comparação entre o inventário físico e a lista do patrimônio.  
+- [x] A) a comparação entre o inventário físico e a lista do patrimônio.  
 - [ ] B) a atualização dos dois itens no registro.  
 - [ ] C) a instalação de cabos no setor.  
 - [ ] D) a elaboração de uma lista de usuários.  
@@ -88,20 +88,20 @@ Leia o trecho para responder à questão 4.
 - [ ] B) descritiva.  
 - [ ] C) expositiva.  
 - [ ] D) argumentativa.  
-- [ ] E) injuntiva ou instrucional.
+- [x] E) injuntiva ou instrucional.
 
 **6.** No contexto “A equipe adotou medidas para mitigar a indisponibilidade do serviço”, o verbo “mitigar” significa:
 
 - [ ] A) registrar detalhadamente.  
 - [ ] B) ampliar sem controle.  
-- [ ] C) reduzir ou atenuar.  
+- [x] C) reduzir ou atenuar.  
 - [ ] D) transferir para outro setor.  
 - [ ] E) interromper definitivamente.
 
 **7.** Em “A equipe atualizou cuidadosamente os terminais”, a palavra “cuidadosamente” é:
 
 - [ ] A) adjetivo que caracteriza “equipe”.  
-- [ ] B) advérbio que modifica o verbo “atualizou”.  
+- [x] B) advérbio que modifica o verbo “atualizou”.  
 - [ ] C) substantivo que funciona como objeto direto.  
 - [ ] D) preposição que liga dois termos.  
 - [ ] E) conjunção que introduz uma oração.
@@ -110,14 +110,14 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) causa.  
 - [ ] B) finalidade.  
-- [ ] C) consequência.  
+- [x] C) consequência.  
 - [ ] D) concessão.  
 - [ ] E) proporção.
 
 **9.** Assinale a frase correta quanto à concordância verbal:
 
 - [ ] A) Faz três meses que os computadores foram instalados.  
-- [ ] B) Houveram vários chamados durante a manhã.  
+- [x] B) Houveram vários chamados durante a manhã.  
 - [ ] C) A equipe de suporte atenderam os usuários.  
 - [ ] D) Segue anexas as recomendações técnicas.  
 - [ ] E) É necessário a atualização das estações.
@@ -126,7 +126,7 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) O técnico começou à revisar os cabos.  
 - [ ] B) A equipe chegou à pé ao setor.  
-- [ ] C) O relatório foi enviado à todos os usuários.  
+- [x] C) O relatório foi enviado à todos os usuários.  
 - [ ] D) O suporte ficou frente à frente com o problema.  
 - [ ] E) O relatório foi encaminhado à direção do hospital.
 
@@ -136,9 +136,12 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) 6  
 - [ ] B) 9  
-- [ ] C) 12  
+- [x] C) 12  
 - [ ] D) 18  
 - [ ] E) 24
+
+ x . 2 - 6 = 18
+ 2x = 24
 
 **12.** Quatro técnicos instalam 15 computadores em 5 horas, mantendo ritmo constante. Quantos computadores seis técnicos instalariam em 4 horas, no mesmo ritmo?
 
@@ -148,10 +151,13 @@ Leia o trecho para responder à questão 4.
 - [ ] D) 22  
 - [ ] E) 24
 
+R = 4 --> 5 --> 15
+6 --> 4 --> x
+
 **13.** Uma caixa contém 5 cabos funcionando e 3 cabos com defeito. Retirando-se um cabo ao acaso, qual é a probabilidade de ele estar funcionando?
 
 - [ ] A) 1/8  
-- [ ] B) 3/8  
+- [x] B) 3/8  
 - [ ] C) 1/2  
 - [ ] D) 5/8  
 - [ ] E) 7/8
@@ -160,9 +166,11 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) 6  
 - [ ] B) 9  
-- [ ] C) 12  
+- [x] C) 12  
 - [ ] D) 15  
 - [ ] E) 23
+
+83 -12 (?)
 
 **15.** A sequência 7, 12, 17, ... segue uma progressão aritmética. Qual é o próximo termo?
 
@@ -170,13 +178,13 @@ Leia o trecho para responder à questão 4.
 - [ ] B) 19  
 - [ ] C) 20  
 - [ ] D) 21  
-- [ ] E) 22
+- [x] E) 22
 
 ### Ética e Qualidade no Serviço Público - questões 16 a 20
 
 **16.** Um chamado exige consultar uma tela que contém dados pessoais de pacientes. Qual conduta é mais adequada?
 
-- [ ] A) Acessar somente os dados necessários ao diagnóstico, preservar o sigilo e registrar a intervenção.  
+- [x] A) Acessar somente os dados necessários ao diagnóstico, preservar o sigilo e registrar a intervenção.  
 - [ ] B) Copiar a tela para um dispositivo pessoal para continuar o trabalho em casa.  
 - [ ] C) Compartilhar os dados com colegas sem relação com o chamado, para obter opiniões.  
 - [ ] D) Usar a conta de outro servidor caso a própria conta não tenha permissão.  
@@ -187,13 +195,13 @@ Leia o trecho para responder à questão 4.
 - [ ] A) interromper o relato e explicar que impressoras não são responsabilidade do suporte.  
 - [ ] B) prometer que o problema será resolvido imediatamente, antes de diagnosticar.  
 - [ ] C) pedir que o usuário tente novamente várias vezes sem verificar o equipamento.  
-- [ ] D) ouvir o relato, confirmar o impacto, explicar os próximos passos e dar retorno.  
+- [x] D) ouvir o relato, confirmar o impacto, explicar os próximos passos e dar retorno.  
 - [ ] E) encaminhar o chamado sem registrar o que já foi observado.
 
 **18.** Uma pessoa está irritada porque perdeu acesso ao sistema durante o atendimento. A resposta mais adequada é:
 
 - [ ] A) exigir que ela se acalme antes de receber qualquer informação.  
-- [ ] B) reconhecer o impacto, fazer perguntas objetivas e explicar o que será verificado.  
+- [x] B) reconhecer o impacto, fazer perguntas objetivas e explicar o que será verificado.  
 - [ ] C) atribuir a falha ao usuário sem analisar o equipamento.  
 - [ ] D) responder com ironia para encerrar a conversa.  
 - [ ] E) ignorar a reclamação e fechar o chamado.
@@ -204,13 +212,13 @@ Leia o trecho para responder à questão 4.
 - [ ] B) pedir ao usuário que contate sozinho todos os setores de TI.  
 - [ ] C) alterar configurações do servidor sem autorização para evitar atraso.  
 - [ ] D) encaminhar apenas a frase “não funciona” para a outra equipe.  
-- [ ] E) registrar os sintomas e testes, acionar a equipe responsável e manter o usuário informado.
+- [x] E) registrar os sintomas e testes, acionar a equipe responsável e manter o usuário informado.
 
 **20.** No atendimento público, qualidade do serviço deve ser entendida como:
 
 - [ ] A) rapidez, ainda que as informações transmitidas estejam incompletas.  
 - [ ] B) cumprimento de qualquer pedido do usuário, mesmo que contrarie regras.  
-- [ ] C) atendimento eficiente, respeitoso e confiável, adequado à necessidade e aos procedimentos.  
+- [x] C) atendimento eficiente, respeitoso e confiável, adequado à necessidade e aos procedimentos.  
 - [ ] D) uso de termos técnicos para demonstrar domínio do assunto.  
 - [ ] E) ausência de comunicação com o usuário até a solução final.
 
@@ -250,7 +258,7 @@ Leia o trecho para responder à questão 4.
 
 **25.** Para investidura no cargo de Auxiliar de Técnico de Informática, o Anexo III exige:
 
-- [ ] A) somente ensino fundamental completo.  
+- [x] A) somente ensino fundamental completo.  
 - [ ] B) graduação em Ciência da Computação.  
 - [ ] C) ensino médio e certificado de curso técnico na área de Informática.  
 - [ ] D) graduação em qualquer área e especialização em redes.  
@@ -261,7 +269,7 @@ Leia o trecho para responder à questão 4.
 **26.** Conforme o art. 196 da Constituição Federal, a saúde:
 
 - [ ] A) é direito apenas de quem contribui para a Previdência Social.  
-- [ ] B) é direito de todos e dever do Estado, garantida por políticas que reduzam riscos e assegurem acesso universal e igualitário.  
+- [x] B) é direito de todos e dever do Estado, garantida por políticas que reduzam riscos e assegurem acesso universal e igualitário.  
 - [ ] C) é responsabilidade exclusiva dos municípios.  
 - [ ] D) deve ser oferecida somente em hospitais públicos.  
 - [ ] E) é um serviço facultativo do Estado.
@@ -272,11 +280,11 @@ Leia o trecho para responder à questão 4.
 - [ ] B) cada município deve oferecer todos os serviços de alta complexidade.  
 - [ ] C) o acesso depende de contribuição financeira prévia.  
 - [ ] D) os atendimentos devem ser idênticos em todas as situações.  
-- [ ] E) todas as pessoas têm direito de acesso às ações e aos serviços de saúde.
+- [x] E) todas as pessoas têm direito de acesso às ações e aos serviços de saúde.
 
 **28.** A Lei nº 8.080/1990 reconhece como fatores determinantes e condicionantes da saúde:
 
-- [ ] A) alimentação, moradia, saneamento, meio ambiente, trabalho, renda, educação, transporte, lazer e acesso a bens e serviços essenciais.  
+- [x] A) alimentação, moradia, saneamento, meio ambiente, trabalho, renda, educação, transporte, lazer e acesso a bens e serviços essenciais.  
 - [ ] B) somente herança genética e idade.  
 - [ ] C) exclusivamente a disponibilidade de hospitais e médicos.  
 - [ ] D) apenas hábitos individuais, sem relação com condições sociais.  
@@ -287,20 +295,20 @@ Leia o trecho para responder à questão 4.
 - [ ] A) centralização em uma única direção federal e atendimento condicionado a seguro privado.  
 - [ ] B) descentralização sem direção única e ausência de participação social.  
 - [ ] C) atendimento restrito à recuperação da saúde, sem prevenção.  
-- [ ] D) descentralização, atendimento integral e participação da comunidade.  
+- [x] D) descentralização, atendimento integral e participação da comunidade.  
 - [ ] E) transferência de toda a responsabilidade aos hospitais.
 
 **30.** A Lei nº 8.142/1990 trata, entre outros assuntos:
 
 - [ ] A) da criação de uma carreira federal de técnicos em informática.  
 - [ ] B) da substituição dos Conselhos de Saúde por empresas privadas.  
-- [ ] C) da participação da comunidade na gestão do SUS e das transferências intergovernamentais de recursos financeiros.  
+- [x] C) da participação da comunidade na gestão do SUS e das transferências intergovernamentais de recursos financeiros.  
 - [ ] D) da organização exclusiva da assistência hospitalar.  
 - [ ] E) da regulamentação do exercício profissional de técnicos de enfermagem.
 
 **31.** Sobre as instâncias colegiadas previstas na Lei nº 8.142/1990, assinale a alternativa correta:
 
-- [ ] A) A Conferência de Saúde é permanente e deliberativa, e o Conselho ocorre a cada quatro anos.  
+- [x] A) A Conferência de Saúde é permanente e deliberativa, e o Conselho ocorre a cada quatro anos.  
 - [ ] B) O Conselho de Saúde é permanente e deliberativo; a Conferência de Saúde reúne-se ordinariamente a cada quatro anos.  
 - [ ] C) Conselho e Conferência são órgãos temporários sem participação de usuários.  
 - [ ] D) A Conferência de Saúde substitui o Poder Legislativo.  
@@ -310,13 +318,13 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) qualquer hospital que ofereça atendimento a dois municípios.  
 - [ ] B) um conjunto de estados sem planejamento integrado.  
-- [ ] C) a divisão interna de uma unidade hospitalar.  
+- [x] C) a divisão interna de uma unidade hospitalar.  
 - [ ] D) uma região definida somente por critérios econômicos, sem serviços mínimos.  
 - [ ] E) um espaço geográfico contínuo formado por municípios vizinhos, organizado para integrar planejamento e execução de ações e serviços de saúde.
 
 **33.** No Decreto nº 7.508/2011, a RENASES corresponde:
 
-- [ ] A) à relação de ações e serviços que o SUS oferece para garantir a integralidade da assistência à saúde.  
+- [x] A) à relação de ações e serviços que o SUS oferece para garantir a integralidade da assistência à saúde.  
 - [ ] B) à lista de medicamentos disponíveis exclusivamente em farmácias privadas.  
 - [ ] C) ao cadastro nacional de profissionais de informática.  
 - [ ] D) ao registro de hospitais que não atendem pelo SUS.  
@@ -326,7 +334,7 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) atendimento exclusivamente hospitalar e episódico.  
 - [ ] B) equipes sem responsabilidade territorial ou vínculo com a população.  
-- [ ] C) trabalho multiprofissional com território definido, acompanhamento da população e ações de promoção, prevenção e cuidado.  
+- [x] C) trabalho multiprofissional com território definido, acompanhamento da população e ações de promoção, prevenção e cuidado.  
 - [ ] D) substituição de toda a rede de atenção especializada.  
 - [ ] E) atendimento apenas em situações de emergência.
 
@@ -335,7 +343,7 @@ Leia o trecho para responder à questão 4.
 - [ ] A) administrar exclusivamente os recursos financeiros dos hospitais.  
 - [ ] B) fiscalizar apenas a qualidade de equipamentos de informática.  
 - [ ] C) substituir as ações de atenção básica por internações.  
-- [ ] D) conhecer, detectar ou prevenir mudanças nos fatores relacionados à saúde e recomendar medidas de prevenção e controle.  
+- [x] D) conhecer, detectar ou prevenir mudanças nos fatores relacionados à saúde e recomendar medidas de prevenção e controle.  
 - [ ] E) tratar somente pacientes já internados.
 
 ### Conhecimentos específicos - questões 36 a 50
@@ -344,13 +352,13 @@ Leia o trecho para responder à questão 4.
 
 - [ ] A) armazena permanentemente todos os arquivos do usuário, mesmo sem unidade de armazenamento.  
 - [ ] B) funciona apenas como fonte de energia.  
-- [ ] C) interpreta e executa instruções, realizando operações de processamento e coordenando atividades do sistema.  
+- [x] C) interpreta e executa instruções, realizando operações de processamento e coordenando atividades do sistema.  
 - [ ] D) exibe imagens no monitor sem depender de outros componentes.  
 - [ ] E) substitui a memória RAM em qualquer situação.
 
 **37.** Em um ciclo básico de processamento de instruções, a sequência mais adequada é:
 
-- [ ] A) buscar a instrução, decodificá-la e executá-la.  
+- [x] A) buscar a instrução, decodificá-la e executá-la.  
 - [ ] B) imprimir o resultado, desligar a memória e buscar a instrução.  
 - [ ] C) formatar o disco, decodificar e reiniciar o sistema.  
 - [ ] D) executar, remover da memória e depois buscar a instrução.  
@@ -361,13 +369,13 @@ Leia o trecho para responder à questão 4.
 - [ ] A) Limpar o interior do equipamento enquanto ele permanece ligado à tomada.  
 - [ ] B) tocar nos contatos da memória sem descarregar eletricidade estática.  
 - [ ] C) abrir a fonte de alimentação para remover poeira dos componentes internos.  
-- [ ] D) desligar e desconectar o equipamento, adotar precauções contra descarga eletrostática e limpar entradas de ar com procedimento apropriado.  
+- [x] D) desligar e desconectar o equipamento, adotar precauções contra descarga eletrostática e limpar entradas de ar com procedimento apropriado.  
 - [ ] E) aplicar líquido de limpeza diretamente sobre a placa-mãe.
 
 **39.** Uma impressora de rede deixou de imprimir em uma estação, embora outras estações ainda consigam usá-la. A primeira ação razoável é:
 
 - [ ] A) reinstalar o sistema operacional da estação.  
-- [ ] B) conferir a fila, o estado da impressora, a conexão da estação e o driver antes de alterar a configuração do servidor.  
+- [x] B) conferir a fila, o estado da impressora, a conexão da estação e o driver antes de alterar a configuração do servidor.  
 - [ ] C) substituir imediatamente o switch do hospital.  
 - [ ] D) apagar todos os arquivos temporários dos usuários.  
 - [ ] E) redefinir a senha de todos os servidores.
@@ -378,11 +386,11 @@ Leia o trecho para responder à questão 4.
 - [ ] B) instalar qualquer driver encontrado, sem verificar compatibilidade.  
 - [ ] C) trocar o endereço IP até o aviso desaparecer.  
 - [ ] D) formatar o disco sem verificar o dispositivo.  
-- [ ] E) identificar o adaptador, instalar um driver compatível obtido de fonte confiável e testar a conexão.
+- [x] E) identificar o adaptador, instalar um driver compatível obtido de fonte confiável e testar a conexão.
 
 **41.** Em Linux, qual comando mostra o diretório de trabalho atual?
 
-- [ ] A) mkdir  
+- [x] A) mkdir  
 - [ ] B) chmod  
 - [ ] C) pwd  
 - [ ] D) grep  
@@ -390,7 +398,7 @@ Leia o trecho para responder à questão 4.
 
 **42.** Em sistemas Linux, o diretório normalmente utilizado para arquivos de configuração do sistema é:
 
-- [ ] A) /etc  
+- [x] A) /etc  
 - [ ] B) /home  
 - [ ] C) /tmp  
 - [ ] D) /media  
@@ -398,7 +406,7 @@ Leia o trecho para responder à questão 4.
 
 **43.** Ao aplicar a permissão numérica 640 a um arquivo Linux, o proprietário recebe:
 
-- [ ] A) leitura, escrita e execução; grupo e outros recebem execução.  
+- [x] A) leitura, escrita e execução; grupo e outros recebem execução.  
 - [ ] B) somente execução; grupo recebe leitura e outros, escrita.  
 - [ ] C) leitura para todos, sem escrita.  
 - [ ] D) leitura e escrita; o grupo recebe leitura; os demais não recebem permissões.  
@@ -407,7 +415,7 @@ Leia o trecho para responder à questão 4.
 **44.** Em distribuições Debian e Ubuntu, o comando apt-get update é usado principalmente para:
 
 - [ ] A) remover o sistema operacional e reinstalá-lo.  
-- [ ] B) atualizar os índices locais de pacotes disponíveis nos repositórios configurados.  
+- [x] B) atualizar os índices locais de pacotes disponíveis nos repositórios configurados.  
 - [ ] C) criar uma conta de usuário automaticamente.  
 - [ ] D) alterar as permissões de todos os arquivos.  
 - [ ] E) instalar um pacote específico sem consultar repositórios.
@@ -418,19 +426,19 @@ Leia o trecho para responder à questão 4.
 - [ ] B) sistemas de arquivos para unidades USB.  
 - [ ] C) comandos para atualizar pacotes Linux.  
 - [ ] D) marcas de processadores usados em computadores pessoais.  
-- [ ] E) ambientes gráficos que oferecem interface e ferramentas de uso do sistema.
+- [x] E) ambientes gráficos que oferecem interface e ferramentas de uso do sistema.
 
 **46.** Em uma planilha configurada em português, qual fórmula soma os valores de B2 até B6?
 
 - [ ] A) =CONTAR(B2:B6)  
 - [ ] B) =MÉDIA(B2:B6)  
-- [ ] C) =SOMA(B2:B6)  
+- [x] C) =SOMA(B2:B6)  
 - [ ] D) =SE(B2:B6)  
 - [ ] E) =JUNTAR(B2:B6)
 
 **47.** Em um editor de textos como Word ou LibreOffice Writer, aplicar estilos de título de forma consistente facilita:
 
-- [ ] A) criar uma hierarquia visual uniforme e gerar sumário automaticamente.  
+- [x] A) criar uma hierarquia visual uniforme e gerar sumário automaticamente.  
 - [ ] B) substituir o sistema operacional.  
 - [ ] C) configurar o endereço IP da impressora.  
 - [ ] D) impedir qualquer alteração futura no documento.  
@@ -438,7 +446,7 @@ Leia o trecho para responder à questão 4.
 
 **48.** Sobre os protocolos usados por clientes de correio eletrônico, assinale a alternativa correta:
 
-- [ ] A) SMTP recebe mensagens do servidor para sincronização e IMAP envia mensagens.  
+- [x] A) SMTP recebe mensagens do servidor para sincronização e IMAP envia mensagens.  
 - [ ] B) IMAP é usado exclusivamente para imprimir anexos.  
 - [ ] C) SMTP e IMAP são protocolos de endereçamento IP automático.  
 - [ ] D) IMAP pode sincronizar mensagens com o servidor; SMTP é usado para envio de mensagens.  
@@ -449,7 +457,7 @@ Leia o trecho para responder à questão 4.
 - [ ] A) DNS, que atribui endereços MAC.  
 - [ ] B) DHCP, que fornece configurações de rede dinamicamente.  
 - [ ] C) SMTP, que configura endereços IP.  
-- [ ] D) HTTP, que distribui máscaras de sub-rede.  
+- [x] D) HTTP, que distribui máscaras de sub-rede.  
 - [ ] E) FTP, que escolhe o gateway da estação.
 
 **50.** Em uma rede que utiliza LTSP e proxy, qual afirmação descreve corretamente ambos?
@@ -458,7 +466,7 @@ Leia o trecho para responder à questão 4.
 - [ ] B) O LTSP é um protocolo de impressão; o proxy instala drivers localmente.  
 - [ ] C) O LTSP atribui endereços IP estáticos; o proxy faz o papel de switch.  
 - [ ] D) O LTSP criptografa o disco; o proxy substitui o sistema operacional.  
-- [ ] E) O LTSP permite que clientes utilizem um ambiente fornecido por servidor pela rede; o proxy intermedeia o tráfego do navegador conforme a configuração da rede.
+- [x] E) O LTSP permite que clientes utilizem um ambiente fornecido por servidor pela rede; o proxy intermedeia o tráfego do navegador conforme a configuração da rede.
 
 ## Prova discursiva
 
