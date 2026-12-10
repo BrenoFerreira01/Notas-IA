@@ -13,15 +13,28 @@ Tags: [[Estudo]], [[Concursos Públicos]]
 ## 1. Por que este concurso importa para mim?
 
 - O que me levou a me inscrever neste concurso?
+> Pressão. Não necessáriamente queria fazer esse concurso em especifico. Ele é abaixo do meu nivel profissional.
+
 - Se ninguém me cobrasse, comparasse ou julgasse, o que ainda faria este objetivo importante para mim?
+  > Provar pra mim mesmo que eu consigo passar em um concurso, que sou capaz e que posso sim conseguir um emprego. 
+  
 - O que espero que este concurso possa abrir na minha vida?
+> Um inicio pra minha carreira profissional, e uma estabilidade financeira até conseguir gerar uma renda a partir do mercado financeiro.
+
 - Além de passar, que progresso pequeno já faria esta semana valer a pena?
+> Sentir que aprendi coisas novas e estou seguindo em direção a vida que quero ter no futuro.
 
 ## 2. O que acontece quando tento estudar?
 
 - Qual é a tarefa exata em que costumo travar: escolher uma matéria, abrir o material, ler, resolver questões ou outra coisa?
+> Abrir o material.
+
 - O que passa pela minha cabeça nos primeiros minutos?
+> Paranoias de julgamento. Fica difícil de pensar claramente.
+
 - O que percebo no corpo e nas emoções?
+> Meu coração acelera, me dá um tic de lixar as unhas e começo a tremer.
+
 - O que faço para escapar desse desconforto? Que alívio isso traz na hora, e qual é o custo depois?
 
 ## 3. Que crítica estou temendo?
