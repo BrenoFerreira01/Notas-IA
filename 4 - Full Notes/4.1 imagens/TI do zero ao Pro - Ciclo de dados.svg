@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Ciclo de dados</title>
+  <desc id="desc">Fluxo de pergunta de negócio, coleta, validação, preparação, análise, comunicação, decisão e monitoramento com retorno de aprendizado.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, Arial, sans-serif; fill: #18313a; }
+      .heading { font-size: 28px; font-weight: 700; }
+      .node { font-size: 17px; font-weight: 600; }
+      .sub { font-size: 13px; }
+      .edge { stroke: #397d71; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#397d71"/></marker>
+  </defs>
+  <rect width="1000" height="330" rx="24" fill="#f2faf7"/>
+  <text x="500" y="48" text-anchor="middle" class="heading">Do problema à próxima pergunta</text>
+  <g fill="#ffffff" stroke="#69a99a" stroke-width="2">
+    <rect x="25" y="110" width="145" height="86" rx="16"/><rect x="195" y="110" width="145" height="86" rx="16"/>
+    <rect x="365" y="110" width="145" height="86" rx="16"/><rect x="535" y="110" width="145" height="86" rx="16"/>
+    <rect x="705" y="110" width="125" height="86" rx="16"/><rect x="855" y="110" width="120" height="86" rx="16"/>
+  </g>
+  <g text-anchor="middle" class="node">
+    <text x="97" y="145">Pergunta</text><text x="267" y="145">Coleta</text>
+    <text x="437" y="145">Validação</text><text x="607" y="145">Preparação</text>
+    <text x="767" y="145">Análise</text><text x="915" y="145">Decisão</text>
+  </g>
+  <g text-anchor="middle" class="sub">
+    <text x="97" y="170">objetivo e métrica</text><text x="267" y="170">fonte e licença</text>
+    <text x="437" y="170">qualidade e contexto</text><text x="607" y="170">limpeza documentada</text>
+    <text x="767" y="170">método e incerteza</text><text x="915" y="170">ação responsável</text>
+  </g>
+  <path d="M170 153 H190 M340 153 H360 M510 153 H530 M680 153 H700 M830 153 H850" class="edge" marker-end="url(#arr)"/>
+  <path d="M915 204 V258 H97 V204" class="edge" marker-end="url(#arr)"/>
+  <text x="505" y="286" text-anchor="middle" class="sub">Comunicar resultado · monitorar efeito · aprender antes de repetir o ciclo</text>
+</svg>

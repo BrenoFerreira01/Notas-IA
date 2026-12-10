@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+  <title id="title">Comunicação cliente-servidor</title>
+  <desc id="desc">O navegador envia uma requisição pela rede para uma API; o servidor valida, consulta serviço ou banco e devolve uma resposta que atualiza a interface.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, Arial, sans-serif; fill: #203749; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .node { font-size: 18px; font-weight: 700; }
+      .sub { font-size: 14px; }
+      .edge { stroke: #4283a6; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#4283a6"/></marker>
+  </defs>
+  <rect width="1000" height="350" rx="24" fill="#f1f8fc"/>
+  <text x="500" y="46" text-anchor="middle" class="heading">Uma interação atravessa várias camadas</text>
+  <rect x="45" y="116" width="210" height="110" rx="18" fill="#e2f1fb" stroke="#5a98b7" stroke-width="2"/>
+  <text x="150" y="155" text-anchor="middle" class="node">Navegador</text><text x="150" y="183" text-anchor="middle" class="sub">HTML · CSS · JavaScript</text>
+  <rect x="395" y="116" width="210" height="110" rx="18" fill="#fff2db" stroke="#d8a644" stroke-width="2"/>
+  <text x="500" y="155" text-anchor="middle" class="node">API / servidor</text><text x="500" y="183" text-anchor="middle" class="sub">regra · validação · acesso</text>
+  <rect x="745" y="116" width="210" height="110" rx="18" fill="#e8f5e8" stroke="#78a46d" stroke-width="2"/>
+  <text x="850" y="155" text-anchor="middle" class="node">Banco / serviço</text><text x="850" y="183" text-anchor="middle" class="sub">persistência autorizada</text>
+  <path d="M255 146 H390 M605 146 H740" class="edge" marker-end="url(#arr)"/>
+  <path d="M745 204 H610 M395 204 H260" class="edge" marker-end="url(#arr)"/>
+  <text x="322" y="131" text-anchor="middle" class="sub">requisição HTTP</text>
+  <text x="678" y="131" text-anchor="middle" class="sub">consulta validada</text>
+  <text x="678" y="248" text-anchor="middle" class="sub">resultado</text>
+  <text x="322" y="248" text-anchor="middle" class="sub">resposta + estado visível</text>
+  <text x="500" y="302" text-anchor="middle" class="sub">Cada camada valida sua responsabilidade; o navegador não é uma fronteira de segurança.</text>
+</svg>

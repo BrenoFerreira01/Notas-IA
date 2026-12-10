@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+  <title id="title">Fluxo de aprendizado de máquina</title>
+  <desc id="desc">Definição do problema, preparação sem vazamento, divisão de dados, treino e comparação, avaliação, revisão de impacto e monitoramento.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, Arial, sans-serif; fill: #30294a; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .node { font-size: 17px; font-weight: 700; }
+      .sub { font-size: 13px; }
+      .edge { stroke: #705caa; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#705caa"/></marker>
+  </defs>
+  <rect width="1000" height="380" rx="24" fill="#f7f5fc"/>
+  <text x="500" y="48" text-anchor="middle" class="heading">Aprender sem confundir treino com evidência</text>
+  <g fill="#ffffff" stroke="#8f7bc4" stroke-width="2">
+    <rect x="35" y="108" width="170" height="88" rx="16"/><rect x="270" y="108" width="190" height="88" rx="16"/>
+    <rect x="525" y="108" width="190" height="88" rx="16"/><rect x="780" y="108" width="185" height="88" rx="16"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="120" y="143" class="node">Problema</text><text x="120" y="169" class="sub">decisão e erro</text>
+    <text x="365" y="143" class="node">Preparação</text><text x="365" y="169" class="sub">sem vazamento</text>
+    <text x="620" y="143" class="node">Treino</text><text x="620" y="169" class="sub">baseline + modelos</text>
+    <text x="872" y="143" class="node">Avaliação</text><text x="872" y="169" class="sub">métrica + incerteza</text>
+  </g>
+  <path d="M205 152 H265 M460 152 H520 M715 152 H775" class="edge" marker-end="url(#arr)"/>
+  <rect x="250" y="258" width="500" height="76" rx="18" fill="#e9e3f9" stroke="#8f7bc4" stroke-width="2"/>
+  <text x="500" y="288" text-anchor="middle" class="node">Revisão de impacto e monitoramento</text>
+  <text x="500" y="313" text-anchor="middle" class="sub">documente limites · avalie erros · retorne ao problema quando necessário</text>
+  <path d="M872 196 V225 H750 M250 296 H150 V225 H120 V202" class="edge" marker-end="url(#arr)"/>
+</svg>

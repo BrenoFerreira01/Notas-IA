@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "813f4b1c05df1cef",
+        "id": "05fb6967ed1d5aa9",
         "type": "tabs",
         "children": [
           {
-            "id": "851ce02114b1773e",
+            "id": "e151b7312a1ca07b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
+                "file": "4 - Full Notes/TI do zero ao Pro/00 - Comece aqui.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00 - Comece aqui"
+            }
+          },
+          {
+            "id": "7a219cc405961070",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4 - Full Notes/Egofobia/Estudar para concurso público sem me prender às críticas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV"
+              "title": "Estudar para concurso público sem me prender às críticas"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,7 +98,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 297.09375,
+    "collapsed": true
   },
   "right": {
     "id": "464d491f440f8438",
@@ -204,50 +220,53 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "851ce02114b1773e",
+  "active": "7a219cc405961070",
   "lastOpenFiles": [
+    "4 - Full Notes/TI do zero ao Pro/00 - Comece aqui.md",
+    "4 - Full Notes/Egofobia/Estudar para concurso público sem me prender às críticas.md",
+    "4 - Full Notes/4.5 - Planejamentos/Estudo para concurso público/docs/superpowers/specs/2026-12-09-estudar-apesar-do-medo-de-criticas-design.md",
+    "4 - Full Notes/4.5 - Planejamentos/Estudo para concurso público/docs/superpowers/specs",
+    "4 - Full Notes/4.5 - Planejamentos/Estudo para concurso público/docs/superpowers",
+    "4 - Full Notes/4.5 - Planejamentos/Estudo para concurso público/docs",
+    "4 - Full Notes/4.5 - Planejamentos/Estudo para concurso público",
+    "4 - Full Notes/TI do zero ao Pro/17 - Fase 2 - Full Stack Java - Aplicações e sistemas.md",
+    "4 - Full Notes/TI do zero ao Pro/16 - Fase 2 - Full Stack Java - Persistência.md",
+    "4 - Full Notes/TI do zero ao Pro/15 - Fase 2 - Full Stack Java - Design e testes.md",
+    "4 - Full Notes/TI do zero ao Pro/14 - Fase 2 - Full Stack Java - Java e orientação a objetos.md",
+    "4 - Full Notes/4.1 imagens/TI do zero ao Pro - Comunicação cliente-servidor.svg",
+    "4 - Full Notes/TI do zero ao Pro/13 - Fase 2 - Full Stack Python - Docker e entrega.md",
+    "4 - Full Notes/TI do zero ao Pro/12 - Fase 2 - Full Stack Python - Django e APIs.md",
+    "4 - Full Notes/TI do zero ao Pro/11 - Fase 2 - Full Stack Python - Python e ambiente.md",
+    "4 - Full Notes/TI do zero ao Pro/10 - Fase 2 - Base web compartilhada.md",
+    "4 - Full Notes/4.1 imagens/TI do zero ao Pro - Ciclo de desenvolvimento e QA.svg",
+    "4 - Full Notes/TI do zero ao Pro/09 - Fase 2 - Qualidade de Software - DevOps e projeto.md",
+    "4 - Full Notes/TI do zero ao Pro/08 - Fase 2 - Qualidade de Software - Automação e integrações.md",
+    "4 - Full Notes/TI do zero ao Pro/07 - Fase 2 - Qualidade de Software - Fundamentos e estratégia.md",
+    "4 - Full Notes/4.1 imagens/TI do zero ao Pro - Fluxo de aprendizado de máquina.svg",
+    "4 - Full Notes/TI do zero ao Pro/06 - Fase 2 - Cientista de Dados - Modelos e projeto.md",
+    "4 - Full Notes/TI do zero ao Pro/05 - Fase 2 - Cientista de Dados - Fundamentos e preparação.md",
+    "4 - Full Notes/4.1 imagens/TI do zero ao Pro - Ciclo de dados.svg",
+    "4 - Full Notes/4 - Full Notes/4.1 imagens/TI do zero ao Pro - Ciclo de dados.svg",
+    "4 - Full Notes/4 - Full Notes/4.1 imagens",
+    "4 - Full Notes/4 - Full Notes",
+    "4 - Full Notes/TI do zero ao Pro/04 - Fase 2 - Analista de Dados - BI e entrega.md",
+    "4 - Full Notes/TI do zero ao Pro/03 - Fase 2 - Analista de Dados - Base e ferramentas.md",
+    "4 - Full Notes/4.1 imagens/TI do zero ao Pro - Mapa das trilhas.svg",
+    "4 - Full Notes/TI do zero ao Pro/02 - Fase 1 - Exploração das áreas de TI.md",
+    "4 - Full Notes/TI do zero ao Pro/01 - Fase 1 - Pensamento computacional e lógica.md",
+    "4 - Full Notes/TI do zero ao Pro",
+    "4 - Full Notes/4.5 - Planejamentos/TI do zero ao Pro/docs/superpowers/plans/2026-12-09-ti-do-zero-ao-pro.md",
+    "4 - Full Notes/4.5 - Planejamentos/TI do zero ao Pro/docs/superpowers/plans",
+    "4 - Full Notes/4.5 - Planejamentos/TI do zero ao Pro/docs/superpowers/specs/2026-12-09-ti-do-zero-ao-pro-design.md",
+    "4 - Full Notes/4.5 - Planejamentos/TI do zero ao Pro/docs/superpowers/specs",
+    "4 - Full Notes/4.5 - Planejamentos/TI do zero ao Pro/docs/superpowers",
+    "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
     "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web/Kanban - Roadmap para uma boa vaga de desenvolvedor web.md",
     "4 - Full Notes/Projetos para enriquecer meu portfólio de programação.md",
     "4 - Full Notes/4.5 - Planejamentos/Roadmap para uma boa vaga de desenvolvedor web.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue, funcionamento antigo e novo.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/Nublue - Backlog.md",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue/backend-implementation-plan.md",
-    "4 - Full Notes/RSI - como usar o indicador.md",
-    "4 - Full Notes/Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web.md",
-    "4 - Full Notes/Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn.md",
-    "4 - Full Notes/Pesquisa - certificados gratuitos.md",
-    "4 - Full Notes/Egofobia/Ergofobia 1.md",
-    "4 - Full Notes/ENADE/ENADE - questionário de treino.md",
-    "4 - Full Notes/ENADE/ENADE - questionario de treino 3.md",
-    "4 - Full Notes/ENADE/ENADE - questionario de treino 2.md",
-    "4 - Full Notes/ENADE/ENADE - assuntos mais cobrados.md",
-    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico.md",
-    "4 - Full Notes/ENADE/Correção do Simulado ENADE — Resultado e diagnóstico 1.md",
-    "4 - Full Notes/ENADE",
-    "4 - Full Notes/Concurso Público/Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV.md",
-    "4 - Full Notes/Concurso Público/Concursos de TI em Belém e Ananindeua - como procurar provas e estudar.md",
-    "4 - Full Notes/Concurso Público",
-    "4 - Full Notes/4.5 - Planejamentos/Kanban - Desenvolvedor Web",
-    "3 - Indexes/Concursos Públicos.md",
-    "3 - Indexes/Carreira.md",
-    "4 - Full Notes/Roadmap de Ciência da Computação.md",
-    "4 - Full Notes/Notação Big O.md",
-    "4 - Full Notes/Estruturas de Dados – Pilhas, Filas e Listas Encadeadas.md",
-    "4 - Full Notes/Egofobia/Sobre o medo de procurar emprego e nn ser bom o suficiente (2).md",
-    "4 - Full Notes/Egofobia/Sobre o medo de fazer algo importante, msm estando encima da hora (1).md",
-    "4 - Full Notes/Egofobia",
-    "4 - Full Notes/Next.js",
-    "4 - Full Notes/4.5 - Planejamentos/Nublue",
-    "4 - Full Notes/4.5 - Planejamentos",
     "4 - Full Notes/4.1 imagens/Sistema de gestão financeira pessoal.png",
     "4 - Full Notes/4.1 imagens/Sistema de controle de estoque e vendas.png",
     "4 - Full Notes/4.1 imagens/Plataforma de gerenciamento de tarefas (Trello simplificado).png",
-    "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png",
-    "4 - Full Notes/4.1 imagens/Automação de processos com Python.png",
-    "4 - Full Notes/4.1 imagens/Dashboard de análise de dados públicos.png",
-    "4 - Full Notes/4.1 imagens/Assistente inteligente para documentação técnica.png",
-    "4 - Full Notes/4.1 imagens",
-    "4 - Full Notes",
-    "3 - Indexes"
+    "4 - Full Notes/4.1 imagens/Plataforma de aprendizado de inglês.png"
   ]
 }

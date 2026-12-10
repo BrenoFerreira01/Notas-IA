@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Mapa das trilhas de TI do zero ao Pro</title>
+  <desc id="desc">Fase comum de lógica e exploração, seguida pela escolha de uma entre cinco especializações e um projeto de portfólio.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, Arial, sans-serif; fill: #172033; }
+      .title { font-size: 30px; font-weight: 700; }
+      .label { font-size: 20px; font-weight: 700; }
+      .body { font-size: 16px; }
+      .small { font-size: 14px; }
+      .box { rx: 18; stroke-width: 2; }
+      .line { stroke: #53627b; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#53627b"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="700" fill="#f6f8fc"/>
+  <text x="600" y="52" text-anchor="middle" class="title">Sua jornada: base comum → escolha → prática</text>
+  <rect x="440" y="82" width="320" height="88" class="box" fill="#e6efff" stroke="#5b84d7"/>
+  <text x="600" y="116" text-anchor="middle" class="label">FASE 1 · BASE COMUM</text>
+  <text x="600" y="144" text-anchor="middle" class="body">Lógica + exploração de 5 áreas</text>
+  <path d="M600 170 V205" class="line" marker-end="url(#arrow)"/>
+  <rect x="440" y="215" width="320" height="74" class="box" fill="#fff3d8" stroke="#d39d32"/>
+  <text x="600" y="246" text-anchor="middle" class="label">ESCOLHA UMA ESPECIALIZAÇÃO</text>
+  <text x="600" y="270" text-anchor="middle" class="small">a decisão é sua; outras trilhas são opcionais</text>
+  <path d="M600 289 V320 H125 V345 M600 320 H1075 V345 M600 320 H362 V345 M600 320 H600 V345 M600 320 H838 V345" class="line"/>
+  <rect x="25" y="350" width="200" height="118" class="box" fill="#e5f7f1" stroke="#399c7a"/>
+  <text x="125" y="385" text-anchor="middle" class="label">Analista de Dados</text>
+  <text x="125" y="414" text-anchor="middle" class="body">Métricas · BI · SQL</text>
+  <text x="125" y="440" text-anchor="middle" class="small">decisões com evidências</text>
+  <rect x="262" y="350" width="200" height="118" class="box" fill="#eee9ff" stroke="#8068be"/>
+  <text x="362" y="385" text-anchor="middle" class="label">Cientista de Dados</text>
+  <text x="362" y="414" text-anchor="middle" class="body">Estatística · ML</text>
+  <text x="362" y="440" text-anchor="middle" class="small">modelos e limites</text>
+  <rect x="500" y="350" width="200" height="118" class="box" fill="#fff0ec" stroke="#cf7259"/>
+  <text x="600" y="385" text-anchor="middle" class="label">Qualidade (QA)</text>
+  <text x="600" y="414" text-anchor="middle" class="body">Estratégia · automação</text>
+  <text x="600" y="440" text-anchor="middle" class="small">risco e evidências</text>
+  <rect x="738" y="350" width="200" height="118" class="box" fill="#e8f4ff" stroke="#548ab5"/>
+  <text x="838" y="385" text-anchor="middle" class="label">Full Stack Python</text>
+  <text x="838" y="414" text-anchor="middle" class="body">Web · Django · API</text>
+  <text x="838" y="440" text-anchor="middle" class="small">interface e serviço</text>
+  <rect x="975" y="350" width="200" height="118" class="box" fill="#f1f3f7" stroke="#67738a"/>
+  <text x="1075" y="385" text-anchor="middle" class="label">Full Stack Java</text>
+  <text x="1075" y="414" text-anchor="middle" class="body">Web · Java · API</text>
+  <text x="1075" y="440" text-anchor="middle" class="small">serviços e persistência</text>
+  <path d="M125 468 V510 H1075 V468 M362 468 V510 M600 468 V510 M838 468 V510 M1075 510 V535" class="line" marker-end="url(#arrow)"/>
+  <rect x="380" y="545" width="440" height="100" class="box" fill="#e8f7dd" stroke="#78a747"/>
+  <text x="600" y="582" text-anchor="middle" class="label">PROJETO AUTORAL DE PORTFÓLIO</text>
+  <text x="600" y="611" text-anchor="middle" class="body">Documente decisões, resultados e limitações</text>
+</svg>

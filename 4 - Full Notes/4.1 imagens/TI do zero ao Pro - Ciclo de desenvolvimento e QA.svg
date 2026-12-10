@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="title desc">
+  <title id="title">Ciclo de desenvolvimento e QA</title>
+  <desc id="desc">Qualidade participa de descoberta, critérios, construção, testes, feedback, correção e nova entrega.</desc>
+  <defs>
+    <style>
+      text { font-family: Inter, Arial, sans-serif; fill: #432c27; }
+      .heading { font-size: 27px; font-weight: 700; }
+      .node { font-size: 17px; font-weight: 700; }
+      .sub { font-size: 13px; }
+      .edge { stroke: #b4654d; stroke-width: 3; fill: none; }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#b4654d"/></marker>
+  </defs>
+  <rect width="1000" height="380" rx="24" fill="#fff7f3"/>
+  <text x="500" y="48" text-anchor="middle" class="heading">Qualidade acompanha o produto durante o ciclo</text>
+  <g fill="#ffffff" stroke="#d88972" stroke-width="2">
+    <rect x="38" y="110" width="175" height="92" rx="16"/><rect x="290" y="110" width="175" height="92" rx="16"/>
+    <rect x="542" y="110" width="175" height="92" rx="16"/><rect x="794" y="110" width="168" height="92" rx="16"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="125" y="146" class="node">Descoberta</text><text x="125" y="173" class="sub">risco e contexto</text>
+    <text x="377" y="146" class="node">Critérios</text><text x="377" y="173" class="sub">comportamento esperado</text>
+    <text x="629" y="146" class="node">Construção</text><text x="629" y="173" class="sub">revisão e testes rápidos</text>
+    <text x="878" y="146" class="node">Verificação</text><text x="878" y="173" class="sub">integração e aceite</text>
+  </g>
+  <path d="M213 156 H285 M465 156 H537 M717 156 H789" class="edge" marker-end="url(#arr)"/>
+  <rect x="335" y="262" width="330" height="72" rx="18" fill="#ffe5dc" stroke="#d88972" stroke-width="2"/>
+  <text x="500" y="292" text-anchor="middle" class="node">Evidência + feedback</text>
+  <text x="500" y="316" text-anchor="middle" class="sub">corrigir · aprender · priorizar o próximo ciclo</text>
+  <path d="M878 202 V298 H670 M335 298 H125 V210" class="edge" marker-end="url(#arr)"/>
+</svg>
