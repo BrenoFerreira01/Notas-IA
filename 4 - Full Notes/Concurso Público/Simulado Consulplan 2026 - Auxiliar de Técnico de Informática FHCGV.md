@@ -148,7 +148,7 @@ Leia o trecho para responder à questão 4.
 - [ ] A) 18  
 - [ ] B) 20  
 - [ ] C) 21  
-- [ ] D) 22  
+- [x] D) 22  
 - [ ] E) 24
 
 R = 4 --> 5 --> 15
@@ -229,20 +229,20 @@ R = 4 --> 5 --> 15
 - [ ] A) a organização do Sistema Único de Saúde em todo o Brasil.  
 - [ ] B) a criação do Hospital de Clínicas Gaspar Vianna.  
 - [ ] C) o Estatuto da Equidade Racial do Pará.  
-- [ ] D) o Regime Jurídico Único dos servidores civis da administração direta, autarquias e fundações públicas do Pará.  
+- [x] D) o Regime Jurídico Único dos servidores civis da administração direta, autarquias e fundações públicas do Pará.  
 - [ ] E) a instalação de redes de computadores em hospitais estaduais.
 
 **22.** A Lei Estadual nº 6.304/2000 está relacionada:
 
 - [ ] A) à criação do Conselho Estadual de Saúde.  
-- [ ] B) à criação da Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna.  
+- [x] B) à criação da Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna.  
 - [ ] C) à instituição do Estatuto da Equidade Racial do Pará.  
 - [ ] D) à regulamentação federal de compras públicas.  
 - [ ] E) à criação da Lei Orgânica da Saúde.
 
 **23.** A Lei Estadual nº 9.341/2021 institui, no Pará:
 
-- [ ] A) o Regime Jurídico Único dos servidores estaduais.  
+- [x] A) o Regime Jurídico Único dos servidores estaduais.  
 - [ ] B) a Política Nacional de Atenção Básica.  
 - [ ] C) a Fundação Pública Estadual Hospital de Clínicas Gaspar Vianna.  
 - [ ] D) a Lei Orgânica do Sistema Único de Saúde.  
@@ -253,7 +253,7 @@ R = 4 --> 5 --> 15
 - [ ] A) não serão objeto de avaliação, salvo se estiverem listadas no conteúdo programático.  
 - [ ] B) serão sempre cobradas, mesmo que não tenham relação com o cargo.  
 - [ ] C) substituem automaticamente todas as normas citadas no conteúdo programático.  
-- [ ] D) somente poderão ser cobradas se forem leis municipais.  
+- [x] D) somente poderão ser cobradas se forem leis municipais.  
 - [ ] E) serão cobradas apenas na prova discursiva.
 
 **25.** Para investidura no cargo de Auxiliar de Técnico de Informática, o Anexo III exige:
