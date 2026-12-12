@@ -1,0 +1,17 @@
+{
+  "frames": [
+    {
+      "url": "https://pomofocus.io/",
+      "displayName": "Pomodoro",
+      "icon": "circle-check",
+      "hideOnMobile": false,
+      "addRibbonIcon": true,
+      "openInCenter": false,
+      "zoomLevel": 1,
+      "forceIframe": false,
+      "customCss": "",
+      "customJs": ""
+    }
+  ],
+  "padding": 5
+}
