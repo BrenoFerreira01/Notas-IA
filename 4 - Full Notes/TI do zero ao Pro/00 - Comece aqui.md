@@ -12,7 +12,7 @@ Tags: [[Estudo]], [[Programação]]
 
 ## O que você vai construir
 
-Você começa aprendendo a decompor problemas e a reconhecer como diferentes equipes de tecnologia trabalham. Ao terminar a primeira fase, escolhe **uma** especialização:
+Você começa aprendendo a decompor problemas e a reconhecer como diferentes equipes de tecnologia trabalham. Depois da fase comum, escolha **uma** especialização para aprofundar. Cada rota termina em um projeto que reúne decisões, implementação e evidências do que você aprendeu.
 
 | Trilha | Pergunta que você aprende a responder | Projeto de conclusão |
 |---|---|---|
@@ -26,19 +26,23 @@ Você começa aprendendo a decompor problemas e a reconhecer como diferentes equ
 
 ## Ordem sugerida
 
-1. Faça [[01 - Fase 1 - Pensamento computacional e lógica]].
-2. Faça [[02 - Fase 1 - Exploração das áreas de TI]] e complete uma pequena atividade de cada área.
-3. Escolha uma especialização usando suas atividades e curiosidade como evidência. A autoavaliação serve para iniciar a conversa consigo mesmo, não para prever sucesso profissional.
-4. Se escolher Python ou Java, estude também a [[10 - Fase 2 - Base web compartilhada]] antes ou junto das notas da linguagem.
-5. Siga todas as notas da especialização escolhida e conclua o projeto. As demais trilhas ficam como referência opcional.
+1. Estude [[01 - Fase 1 - Pensamento computacional e lógica]]. Você vai transformar um problema cotidiano em instruções que podem ser verificadas.
+2. Em [[02 - Fase 1 - Exploração das áreas de TI]], experimente as cinco áreas usando o mesmo cenário. Assim, você compara o tipo de problema, em vez de comparar apenas nomes de cargos.
+3. Escolha uma especialização com base nas atividades que despertaram sua curiosidade. O exercício ajuda a organizar suas observações; ele não prevê sucesso profissional.
+4. Se escolher Python ou Java, estude também a [[10 - Fase 2 - Base web compartilhada]]. Ela apresenta a interface e a comunicação que os dois caminhos vão reutilizar.
+5. Siga as notas da trilha escolhida e conclua o projeto. As outras rotas ficam disponíveis como referência, sem necessidade de estudar todas ao mesmo tempo.
 
-## Como estudar
+## Faça sua primeira sessão
 
-- Reserve de 3 a 5 sessões por semana. Em cada sessão, leia um conceito, refaça o exemplo sem copiar e anote uma dúvida.
-- Mantenha um repositório por projeto. Inclua objetivo, dados usados, decisões, como reproduzir e o que ainda não funciona.
-- Tente cada exercício antes de abrir a solução. Compare sua resposta com os critérios, não apenas com as palavras do gabarito.
-- Registre o que aprendeu e os erros que corrigiu. Um histórico honesto é mais útil que um projeto que parece perfeito.
-- Faça pausas de revisão: depois de cada nota, explique o tema em voz alta como se estivesse apresentando a alguém da equipe.
+Use a primeira nota como uma pequena aula prática. Uma sessão de 35 a 50 minutos já permite entender o ritmo do material.
+
+1. **Escolha um trecho curto.** Leia uma seção, como “Decompor” em [[01 - Fase 1 - Pensamento computacional e lógica]]. Não tente memorizar toda a nota de uma vez.
+2. **Marque as palavras novas.** Continue lendo até encontrar a explicação simples. Se um termo continuar obscuro, anote-o para consultar na documentação ligada à nota.
+3. **Refaça o exemplo.** Cubra a solução e tente executá-la no papel. Depois, mude um dado de entrada e preveja o resultado antes de conferir.
+4. **Compare os passos.** Se sua saída for diferente, localize o primeiro passo que divergiu. Esse ponto costuma ensinar mais do que apenas trocar a resposta pela solução do gabarito.
+5. **Registre uma evidência.** Salve o exercício, um pequeno código ou uma explicação com suas palavras. Termine anotando qual será sua próxima atividade.
+
+Nos assuntos novos, volte ao exemplo no dia seguinte e tente explicá-lo sem olhar a nota. Ao avançar, você vai trocar exercícios menores por projetos que integram mais de uma ideia.
 
 ## Pré-requisitos e ferramentas
 
@@ -52,7 +56,7 @@ A página pública consultada descreve aproximadamente dois meses para a etapa d
 
 Considere uma etapa concluída quando você consegue:
 
-- explicar o conceito com suas palavras;
+- explicar o conceito com suas palavras e dar um exemplo próprio;
 - refazer o exercício sem consultar a solução;
 - apontar uma limitação ou risco do que produziu;
 - mostrar um artefato reproduzível (consulta, script, teste, relatório ou aplicação);
@@ -82,3 +86,5 @@ Considere uma etapa concluída quando você consegue:
 - [[15 - Fase 2 - Full Stack Java - Design e testes]]
 - [[16 - Fase 2 - Full Stack Java - Persistência]]
 - [[17 - Fase 2 - Full Stack Java - Aplicações e sistemas]]
+
+---

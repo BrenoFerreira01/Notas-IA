@@ -9,58 +9,78 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Levantar riscos, escrever critérios de aceitação observáveis, planejar testes e comunicar evidências de modo que a equipe possa decidir o que corrigir e o que liberar.
+Ao concluir esta nota, você vai levantar riscos, escrever critérios observáveis, planejar testes e comunicar evidências para ajudar a equipe a decidir o que corrigir e o que liberar.
 
 ![[TI do zero ao Pro - Ciclo de desenvolvimento e QA.svg]]
 
 ## 1. O que QA faz
 
-Qualidade é responsabilidade compartilhada. QA (Quality Assurance) ajuda a melhorar processos e prevenir defeitos; testes executados ajudam a encontrar falhas no produto e reduzir incerteza. Testar não prova ausência de defeitos: um resultado válido descreve o ambiente, a versão, os dados e o que foi observado.
+Imagine que uma pessoa comprou um produto, mas a loja confirmou o pedido duas vezes. A equipe precisa entender o que a pessoa fez, o que o sistema mostrou e o que foi salvo. QA ajuda a definir como investigar, qual resultado seria correto e que evidência permitirá repetir o caso.
 
-Um defeito é uma condição no artefato; uma falha é um comportamento incorreto observado; um erro humano pode introduzir o defeito. Diferencie também severidade (impacto) de prioridade (ordem de correção). Um defeito visual pode ser muito prioritário se impedir uma tarefa essencial.
+Qualidade é responsabilidade compartilhada. **QA** (Quality Assurance) melhora processos e ajuda a prevenir defeitos. Testes executados encontram falhas e reduzem incerteza. Um resultado válido descreve ambiente, versão, dados e o que foi observado; testar não prova que não existem defeitos.
+
+Diferencie três termos:
+
+- Um **erro humano** pode introduzir um defeito, como interpretar “confirmar pedido” de forma diferente da regra.
+- Um **defeito** é uma condição incorreta em um artefato, como salvar dois pedidos para um único envio.
+- Uma **falha** é o comportamento incorreto observado quando o sistema executa, como exibir duas confirmações.
+
+Severidade descreve o impacto do defeito; prioridade organiza quando a equipe deve corrigir. Um problema visual pode ter prioridade alta se impedir uma tarefa essencial.
 
 ## 2. Testes no ciclo de desenvolvimento
 
-Teste pode ocorrer antes e depois de integrar código: refinamento de requisitos, revisão, teste unitário, teste de componente, integração, sistema e aceite. Manutenção e mudanças exigem regressão. Shift left significa incluir qualidade mais cedo, sem remover a necessidade de testar o produto integrado.
+A equipe pode verificar qualidade antes e depois de integrar código: refinar requisitos, revisar mudanças, testar unidade, componente, integração, sistema e aceite. Depois de alterar uma parte, testes de regressão ajudam a conferir que outros fluxos continuam funcionando. “Shift left” significa incluir qualidade mais cedo; não elimina a necessidade de testar o produto integrado.
 
-Os sete princípios associados ao CTFL incluem: testar revela presença de defeitos, não prova ausência; teste exaustivo é impraticável; testar cedo economiza retrabalho; defeitos tendem a se concentrar; repetir sempre os mesmos testes perde eficácia; abordagem depende do contexto; e ausência de defeitos encontrados não garante produto útil.
+Os sete princípios associados ao CTFL lembram limites do trabalho: testes revelam defeitos, não provam ausência; teste exaustivo é impraticável; testar cedo economiza retrabalho; defeitos tendem a se concentrar; repetir sempre os mesmos casos perde eficácia; a abordagem depende do contexto; e ausência de defeitos encontrados não garante um produto útil.
 
-A pirâmide de testes é uma heurística: muitos testes rápidos e localizados, uma quantidade menor de integração e menos testes de interface custosos. A proporção depende do produto. Teste de caixa-preta verifica entradas e saídas sem depender da implementação; caixa-branca usa conhecimento estrutural; abordagens baseadas em experiência dependem de investigação informada.
+A pirâmide de testes é uma heurística: muitos testes rápidos e localizados, menos testes de integração e ainda menos testes de interface custosos. A proporção depende do produto. Caixa-preta verifica entradas e saídas; caixa-branca usa conhecimento interno da estrutura; técnicas baseadas em experiência usam investigação informada.
 
-Técnicas úteis: classes de equivalência, valores-limite, tabela de decisão, transição de estado, cobertura de decisões e teste exploratório com notas de sessão. Planeje por risco: impacto × probabilidade × dificuldade de detectar. Registre o que ficou fora.
+Você pode criar casos por classes de equivalência, valores-limite, tabelas de decisão, transições de estado e cobertura de decisões. No teste exploratório, investigue uma hipótese e mantenha notas de sessão. Priorize risco considerando impacto, probabilidade e dificuldade de detectar. Registre também o que ficou fora do escopo.
 
 ## 3. Critérios, histórias e Gherkin
 
-Uma história descreve necessidade e valor, não uma lista de telas. Critérios de aceitação esclarecem comportamentos testáveis. A definição de pronto é um acordo da equipe, não prova matemática de qualidade.
+Uma história descreve uma necessidade e o valor esperado, não apenas uma tela. Os critérios de aceitação tornam o comportamento verificável. A definição de pronto é um acordo da equipe, não uma prova matemática de qualidade.
 
-Um MVP (produto mínimo viável) é a menor entrega que permite testar uma hipótese de valor com aprendizado real. Não significa ignorar qualidade, privacidade ou risco: defina escopo pequeno, critérios observáveis e o que fará a equipe continuar, revisar ou interromper a experiência.
+Uma versão inicial de uma loja (MVP, produto mínimo viável) deve ser pequena o bastante para testar uma hipótese de valor. Isso não significa ignorar qualidade, privacidade ou risco. Defina escopo, critérios observáveis e o que fará a equipe continuar, rever ou parar a experiência.
 
-Exemplo de história: “Como cliente, quero acompanhar um pedido para saber se ele foi enviado”.
+Considere esta história: “Como cliente, quero acompanhar um pedido para saber se ele foi enviado”. Um cenário de sucesso pode ser escrito assim:
 
     Cenário: pedido enviado
       Dado que o pedido confirmado tem código de rastreio
       Quando a pessoa abre o acompanhamento
       Então deve ver o status e a data da última atualização
 
-Inclua cenários para pedido inexistente, atraso na atualização e usuário sem permissão. Gherkin ajuda a conversar; não substitui detalhes técnicos ou revisão humana.
+Agora varie uma condição por vez: pedido inexistente, atraso na atualização e usuário sem permissão. Gherkin ajuda equipe e negócio a conversar; ele não substitui detalhes técnicos nem revisão humana.
 
 ## 4. Planejamento e relatório
 
-Um plano conciso registra objetivo, escopo, riscos, ambiente, dados, tipos de teste, critérios de entrada/saída, responsáveis e evidências. Um relatório de defeito útil contém versão, passos mínimos para reproduzir, resultado esperado, resultado observado, evidência sem dados pessoais e impacto. Teste exploratório combina aprendizado e execução; anote o que foi investigado para permitir continuidade.
+Um plano conciso registra objetivo, escopo, riscos, ambiente, dados, tipos de teste, critérios de entrada e saída, responsáveis e evidências. Para cada cenário, deixe claro o que a equipe precisa observar.
 
-Em times ágeis, qualidade participa do refinamento, planejamento, daily, revisão e retrospectiva conforme a forma de trabalho. Scrum e Kanban são formas de organizar colaboração; nenhum ritual garante qualidade por si só. GitHub pode guardar testes e documentação, com revisão de alterações.
+Um relato de defeito que diz “não funciona” é difícil de reproduzir. Inclua versão, ambiente, passos mínimos, resultado esperado, resultado observado, evidência sem dados pessoais e impacto. Remova passos desnecessários até localizar a menor sequência que ainda reproduz a falha.
+
+Teste exploratório combina aprendizado e execução. Anote o que tentou, o que aconteceu e o que ainda precisa investigar para que outra pessoa consiga continuar.
+
+Em times ágeis, qualidade participa do refinamento, planejamento, reunião diária, revisão e retrospectiva de acordo com a forma de trabalho. Scrum e Kanban organizam colaboração; nenhum ritual garante qualidade por si só. GitHub pode guardar testes e documentação com revisão de alterações.
 
 ## Prática guiada
 
-Para um formulário de cadastro, teste a regra “a senha deve ter pelo menos 12 caracteres e confirmação igual”.
+Para um formulário de cadastro, a regra é: “a senha deve ter pelo menos 12 caracteres e a confirmação deve ser igual”. Construa os casos antes de automatizar:
+
+| Entrada | Resultado esperado | Regra verificada |
+|---|---|---|
+| 11 caracteres | rejeitar | valor abaixo do limite |
+| 12 caracteres e confirmação igual | aceitar se os demais critérios forem válidos | limite incluído |
+| confirmação diferente | rejeitar | comparação entre campos |
+| campos vazios | rejeitar | preenchimento obrigatório |
+| espaços finais | aplicar a regra definida pelo produto | normalização explícita |
 
 ### Resposta comentada
 
-Casos: 11 caracteres (rejeitar), 12 (aceitar se todos os demais critérios forem válidos), confirmação diferente (rejeitar), campos vazios (rejeitar), espaços finais conforme regra explícita. A senha não deve aparecer em logs ou capturas. Registre quais regras adicionais — por exemplo, senha vazada, MFA e limite de tentativas — pertencem a outra decisão de segurança.
+A tabela testa o limite inferior e as regras de confirmação. A linha de espaços não tem resposta universal: a equipe deve decidir se remove ou preserva o espaço antes de validar. A senha não deve aparecer em logs ou capturas. Regras adicionais, como senha vazada, MFA e limite de tentativas, precisam de critérios próprios.
 
 ## Plano de desenvolvimento profissional
 
-Escolha uma habilidade por vez: escrever critérios claros, automatizar um fluxo, analisar logs ou comunicar risco. Faça uma pequena prática, peça revisão a alguém e registre o que mudou. Um currículo deve distinguir estudo, experiência profissional e projeto pessoal; não apresente atividade fictícia como trabalho real.
+Escolha uma habilidade por vez: escrever critérios claros, automatizar um fluxo, analisar logs ou comunicar risco. Pratique em um exemplo pequeno, peça revisão e registre o que mudou. No currículo, diferencie estudo, experiência profissional e projeto pessoal; não apresente atividade fictícia como trabalho real.
 
 ## Fontes
 
@@ -71,4 +91,6 @@ Escolha uma habilidade por vez: escrever critérios claros, automatizar um fluxo
 
 ## Próxima etapa
 
-Automatize partes repetíveis da estratégia em [[08 - Fase 2 - Qualidade de Software - Automação e integrações]].
+Use critérios e riscos para escolher automações em [[08 - Fase 2 - Qualidade de Software - Automação e integrações]].
+
+---
