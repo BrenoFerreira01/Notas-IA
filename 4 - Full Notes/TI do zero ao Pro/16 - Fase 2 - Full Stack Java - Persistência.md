@@ -9,11 +9,13 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Modelar dados relacionais, manipular esquema e registros com SQL, mapear entidades Java para tabelas com JPA e comparar um banco de documentos para uma necessidade específica.
+Nesta etapa, você modela dados relacionais, altera esquemas e registros com SQL, mapeia entidades Java para tabelas com JPA e compara um banco de documentos para uma necessidade específica.
 
 ## 1. Modelo relacional
 
-Uma entidade representa um conceito do domínio; atributos tornam-se colunas; relacionamentos usam chaves. Defina a granularidade e as regras antes de criar tabelas. Chave primária identifica uma linha; chave estrangeira mantém referência; restrições NOT NULL, UNIQUE e CHECK protegem invariantes.
+Uma entidade representa um conceito do domínio; seus atributos viram colunas; relacionamentos usam chaves. Antes de criar tabelas, defina a granularidade: cada linha representa um pedido, um item de pedido ou um produto?
+
+A chave primária identifica uma linha. A chave estrangeira mantém uma referência. Restrições `NOT NULL`, `UNIQUE` e `CHECK` protegem regras que precisam valer mesmo se outra parte do sistema gravar dados.
 
     CREATE TABLE produto (
       id BIGINT PRIMARY KEY,
@@ -21,13 +23,15 @@ Uma entidade representa um conceito do domínio; atributos tornam-se colunas; re
       preco DECIMAL(10, 2) NOT NULL CHECK (preco >= 0)
     );
 
-DDL cria ou altera estruturas; DML consulta e modifica dados. Prepare migrações revisáveis. Índices podem acelerar filtros e ordenações, com custo de armazenamento e gravação. Use plano de execução e carga representativa antes de afirmar que a consulta melhorou.
+    CREATE INDEX idx_produto_nome ON produto (nome);
+
+Neste exemplo, o banco rejeita produto sem nome ou com preço negativo. O índice pode ajudar a localizar produtos por nome, mas ocupa armazenamento e torna gravações mais caras. Meça com um volume representativo antes de concluir que a consulta melhorou.
+
+DDL cria ou altera estruturas; DML consulta e modifica registros. Prepare migrações revisáveis e use transações para mudanças que precisam ser atômicas. Consulte o plano de execução para compreender uma consulta em vez de adivinhar que índice falta.
 
 ## 2. ORM, JPA e repositórios
 
-ORM mapeia objetos a registros. Jakarta Persistence (JPA) define APIs e conceitos para persistência; Hibernate é uma implementação conhecida. Uma entidade deve representar estado persistido e relações com intenção clara. Repositórios encapsulam operações; evite expor consultas sem limite ou carregar grafo inteiro sem medir.
-
-Exemplo conceitual:
+Um ORM mapeia objetos a registros. Jakarta Persistence (JPA) define APIs e conceitos de persistência; Hibernate é uma implementação conhecida. Uma entidade representa estado persistido e relações que você escolheu explicitar.
 
     @Entity
     class Produto {
@@ -39,23 +43,29 @@ Exemplo conceitual:
         private String nome;
     }
 
-Transações delimitam operações que precisam ser atômicas. Teste integração com banco isolado, verificando migrações, chaves, restrições e consulta produzida. Um teste em memória pode não reproduzir todo comportamento do banco escolhido.
+O exemplo descreve um produto com identificador gerado e nome obrigatório. Em uma aplicação, complete construtores, acessos e regras conforme o framework e o projeto. Repositórios encapsulam operações; evite consultas sem limite ou carregamento de relações que ainda não são necessárias.
+
+Transações delimitam operações que devem acontecer por inteiro. Teste a integração com banco isolado, verificando migrações, chaves, restrições e consulta produzida. Um banco em memória pode não reproduzir todos os comportamentos do banco escolhido.
 
 ## 3. NoSQL e MongoDB
 
-Banco de documentos guarda estruturas flexíveis em documentos. MongoDB pode ser adequado quando formato e padrão de acesso favorecem documentos; ainda é preciso modelar. Decida se uma relação fica embutida ou referenciada considerando tamanho, atualização e consultas. NoSQL não significa ausência de esquema ou consistência.
+Um banco de documentos guarda estruturas flexíveis. MongoDB pode ser adequado quando o formato e o padrão de acesso favorecem documentos; ainda assim, você precisa modelar.
 
-Compare a mesma funcionalidade nos dois modelos: quais consultas são comuns? Que campos mudam juntos? Como impedir duplicidade? Qual consistência o produto exige? Teste consultas e operadores com dados fictícios.
+Para decidir entre embutir uma relação ou guardar uma referência, considere tamanho, frequência de atualização e consultas. Se cada leitura precisa do pedido e de seus itens, embutir pode simplificar a leitura. Se um catálogo é compartilhado por muitos pedidos, referências podem evitar cópias inconsistentes. Essas escolhas dependem do uso e das garantias necessárias.
+
+Compare a mesma funcionalidade nos dois modelos. Liste as consultas frequentes, os campos que mudam juntos, como impedir duplicidade e qual consistência o produto exige.
+
+NoSQL não significa ausência de esquema ou de regras.
 
 ## Exercício e gabarito
 
-Uma tabela de itens de pedido repete nome do produto em cada linha. Que risco isso cria?
+Uma tabela de itens de pedido repete o nome atual do produto em cada linha. Que risco isso cria?
 
-**Gabarito:** atualização inconsistente e divergência de informação. Uma referência a produto pode normalizar dados atuais, mas uma venda talvez precise guardar uma descrição e preço históricos para preservar o que foi comprado. A regra depende do domínio e precisa ser documentada.
+**Gabarito:** o nome pode ser atualizado em algumas linhas e permanecer antigo em outras. Uma referência à tabela de produtos mantém o nome atual em um lugar. Porém, uma venda pode precisar guardar descrição e preço históricos para registrar exatamente o que foi comprado. A regra depende do domínio e precisa ser documentada.
 
 ## Projeto
 
-Modele clientes, produtos, pedidos e itens. Implemente CRUD, constraints, uma consulta de agregação, migrações e testes de integração. Adicione uma comparação curta com um documento MongoDB para o catálogo e justifique qual solução escolheu. Não conclua que uma tecnologia vence em geral.
+Modele clientes, produtos, pedidos e itens. Implemente CRUD, restrições, uma consulta de agregação, migrações e testes de integração. Adicione uma comparação curta com um documento MongoDB para o catálogo e justifique a solução escolhida. Não conclua que uma tecnologia vence em todos os casos.
 
 ## Fontes
 
@@ -68,3 +78,5 @@ Modele clientes, produtos, pedidos e itens. Implemente CRUD, constraints, uma co
 ## Próxima etapa
 
 Use esses dados em uma aplicação web e em um exercício de arquitetura: [[17 - Fase 2 - Full Stack Java - Aplicações e sistemas]].
+
+---

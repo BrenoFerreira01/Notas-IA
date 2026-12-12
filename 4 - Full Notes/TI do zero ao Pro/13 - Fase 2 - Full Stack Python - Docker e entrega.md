@@ -9,11 +9,13 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Empacotar uma aplicação Django para execução repetível, validar banco e migrações, configurar uma integração contínua e explicar o que ainda seria necessário para operar uma aplicação pública.
+Nesta etapa, você empacota uma aplicação Django para execução repetível, valida banco e migrações, configura integração contínua e explica o que ainda seria necessário para operar uma aplicação pública.
 
 ## 1. Imagens e contêineres
 
-Uma imagem reúne camadas de sistema e dependências; um contêiner é uma instância dessa imagem em execução. Um Dockerfile descreve como construir a imagem. Volumes mantêm dados fora da camada efêmera do contêiner; redes conectam serviços. A instrução EXPOSE documenta uma porta, mas não a publica por si só.
+Uma imagem reúne camadas do sistema e dependências; um contêiner é uma instância dessa imagem em execução. O Dockerfile descreve como construir a imagem. Volumes mantêm dados fora da camada efêmera do contêiner; redes conectam serviços. `EXPOSE` documenta uma porta, mas não a publica por si só.
+
+Leia este Dockerfile linha a linha:
 
     FROM python:3.12-slim
     WORKDIR /app
@@ -22,40 +24,57 @@ Uma imagem reúne camadas de sistema e dependências; um contêiner é uma inst�
     COPY . .
     CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
 
-Este exemplo é didático para desenvolvimento. Uma imagem de produção precisa de versão de base controlada, usuário com menor privilégio, coleta de arquivos estáticos, configuração segura, migrações planejadas, servidor adequado e monitoramento. Não inclua arquivo .env com segredo dentro da imagem.
+`FROM` escolhe uma base, `WORKDIR` define o diretório de trabalho, `COPY` leva arquivos para a imagem e `RUN` instala dependências. `CMD` inicia o servidor. Este comando é didático para desenvolvimento; `runserver` não é o servidor recomendado para produção.
+
+Uma imagem de produção precisa de versão de base controlada, usuário com menor privilégio, arquivos estáticos, configuração segura, migrações planejadas, servidor adequado e monitoramento. Não copie um arquivo `.env` com segredo para dentro da imagem.
+
+Como o Dockerfile usa `COPY . .`, exclua credenciais e arquivos locais do contexto de build com `.dockerignore`:
+
+    **/.env
+    **/.env.*
+    .venv/
+    **/.venv/
+    __pycache__/
+    **/__pycache__/
+    *.py[cod]
+    .git/
+
+Mantenha `.env.example` apenas como referência sem credenciais e injete configuração no ambiente de execução. O Docker ignora os caminhos listados durante o build, então `COPY . .` não leva esses arquivos para a imagem.
 
 ## 2. Pipeline de CI/CD
 
-Um fluxo típico baixa o código, prepara ambiente, instala dependências fixadas, roda checagens, testes com banco isolado, constrói imagem e publica artefato. A publicação em produção deve ter controle e rollback. GitHub Actions, CircleCI ou Jenkins automatizam etapas semelhantes, mas a sintaxe e permissões variam.
+Um fluxo de integração contínua costuma baixar o código, preparar o ambiente, instalar dependências fixadas, rodar checagens, executar testes com banco isolado, construir imagem e guardar o artefato. A publicação em produção precisa de controles e plano de rollback.
 
-Separar configuração de código facilita mover entre ambientes. Armazene segredos no cofre de CI, use permissões mínimas e revise logs. Um pipeline verde não substitui monitoramento ou aprovação de mudança quando exigida pelo contexto.
+GitHub Actions, CircleCI e Jenkins automatizam etapas semelhantes, mas sintaxe, permissões e relatórios variam. Compare um pipeline que faz as mesmas verificações. Separe configuração de código para mover entre ambientes; guarde segredos no cofre de CI, use permissões mínimas e revise logs.
+
+Um pipeline verde mostra que as etapas configuradas passaram. Ele não substitui monitoramento ou aprovação de mudança quando o contexto exige.
 
 ## 3. SQL aplicado ao produto
 
-Modele cliente, produto, pedido e item com chaves e restrições. DDL descreve objetos, como tabelas e índices; DML insere, altera, remove e consulta registros. Agregações respondem perguntas como receita por período. Transações protegem operações relacionadas.
+Modele cliente, produto, pedido e item com chaves e restrições. DDL descreve objetos como tabelas e índices; DML insere, altera, remove e consulta registros. Agregações respondem perguntas como receita por período. Transações protegem operações relacionadas.
 
-Uma restrição de unicidade pode impedir duplicar um identificador de pedido. Chaves estrangeiras mantêm integridade. Índices apoiam consultas selecionadas, com custo de escrita e armazenamento. Um diagrama de entidade-relacionamento ajuda a revisar o modelo antes da aplicação.
+Uma restrição de unicidade pode impedir duplicação de identificador do pedido. Chaves estrangeiras mantêm integridade entre tabelas. Índices apoiam consultas selecionadas, mas têm custo de escrita e armazenamento. Desenhe um diagrama de entidade-relacionamento e revise a granularidade antes de criar as tabelas.
 
 ## Projeto final — aplicação de livraria
 
-Implemente catálogo, busca, carrinho e pedido com Django. O curso pede integração front-end/back-end; use a nota [[10 - Fase 2 - Base web compartilhada]] como interface de referência. Para o produto demonstrável, documente:
+Implemente catálogo, busca, carrinho e pedido com Django. Use [[10 - Fase 2 - Base web compartilhada]] como referência para a interface. Para mostrar como a aplicação pode ser reproduzida, entregue:
 
 1. instalação e execução local;
 2. esquema de dados e decisões de API;
-3. validação, autorização, erros e testes;
+3. validação, autorização, erros e evidências de teste;
 4. construção da imagem e configuração de rede;
 5. pipeline executado e artefatos gerados;
-6. lacunas de produção: backups, observabilidade, atualizações, privacidade e recuperação.
+6. lacunas de produção, como backups, observabilidade, atualizações, privacidade e recuperação.
 
 ### Exercício e gabarito
 
 Um contêiner é removido e os pedidos desaparecem. O que faltou?
 
-**Gabarito:** persistência fora da camada efêmera, como volume ou serviço de banco adequado, além de backup e procedimento de restauração. Um volume não é backup por si só. Documente retenção e teste recuperação em ambiente seguro.
+**Gabarito:** persistência fora da camada efêmera, como volume ou serviço de banco adequado, além de backup e procedimento de restauração. Volume não é backup por si só. Documente retenção e teste a recuperação em ambiente seguro.
 
 ## Próximas etapas
 
-Após concluir o projeto, avalie operação e segurança antes de publicar. Não exponha uma demonstração com dados reais ou credenciais. Anote o que precisa ser revisado conforme versões e provedor escolhidos.
+Antes de publicar, avalie operação e segurança. Não exponha uma demonstração com dados reais ou credenciais. Registre o que precisa ser revisto conforme as versões e o provedor escolhidos.
 
 ## Fontes
 
@@ -71,3 +90,5 @@ Após concluir o projeto, avalie operação e segurança antes de publicar. Não
 - [[10 - Fase 2 - Base web compartilhada]]
 - [[12 - Fase 2 - Full Stack Python - Django e APIs]]
 - [[00 - Comece aqui]]
+
+---

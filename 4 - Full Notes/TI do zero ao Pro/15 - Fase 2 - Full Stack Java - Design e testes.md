@@ -9,30 +9,34 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Organizar código para que regras possam ser alteradas com menor risco, testar comportamentos e reconhecer recursos avançados da linguagem sem usá-los apenas por novidade.
+Nesta etapa, você organiza código para alterar regras com menos risco, testa comportamentos e reconhece recursos avançados da linguagem sem usá-los apenas por novidade.
 
 ## 1. Composição, herança e padrões
 
-Use composição quando um objeto precisa colaborar com outro sem assumir que é o mesmo tipo. Herança é adequada quando a relação “é um” respeita o contrato da classe base. Composição costuma facilitar troca de dependência e teste.
+Imagine que um pedido precisa calcular frete. Se `Pedido` cria um serviço de transportadora concreto, trocar o fornecedor exige alterar a própria regra do pedido. Se o pedido recebe uma colaboração bem definida, o teste pode usar uma implementação controlada e a aplicação pode escolher outro serviço.
 
-Padrões aparecem para problemas recorrentes:
+Composição reúne objetos que colaboram sem afirmar que um é o outro. Herança representa uma relação “é um” quando o subtipo respeita o contrato da classe base. Composição costuma facilitar troca de dependência e teste.
 
-- **Builder:** construir objetos com parâmetros nomeados e etapas claras.
-- **Factory / Abstract Factory:** concentrar a criação de objetos relacionados quando o cliente não deve depender de classes concretas; compare custo e simplicidade antes de aplicar.
-- **Singleton:** restringir uma instância, mas pode esconder estado compartilhado e dificultar testes; use com justificativa.
-- **Composite:** tratar objetos individuais e composições por uma interface comum.
+Padrões descrevem respostas recorrentes; escolha-os quando o problema aparecer:
 
-Inversão de controle transfere a criação ou orquestração a um contêiner ou componente externo. Injeção de dependência fornece as colaborações para a classe. Em Spring, injeção pelo construtor torna dependências explícitas e facilita substituí-las em testes.
+- **Builder:** constrói objetos em etapas claras, especialmente quando há muitos parâmetros opcionais.
+- **Factory / Abstract Factory:** centraliza a criação de objetos relacionados quando o cliente não deve depender de classes concretas.
+- **Singleton:** restringe uma instância, mas pode esconder estado compartilhado e dificultar testes.
+- **Composite:** permite tratar objetos individuais e composições por uma interface comum.
+
+Inversão de controle transfere a criação ou orquestração para um contêiner ou componente externo. Injeção de dependência fornece as colaborações necessárias à classe. Em Spring, injeção pelo construtor torna dependências explícitas e permite substituí-las em testes. Não introduza um contêiner para resolver uma dependência que uma chamada simples já resolve com clareza.
 
 ## 2. Testes, cobertura e TDD
 
-Teste unitário verifica uma unidade em isolamento; teste de componente verifica uma parte integrada; teste de integração verifica fronteiras como banco ou API. Cobertura mostra quais trechos foram executados, não se as asserções detectariam um erro. Teste primeiro uma regra com exemplo claro e uma expectativa observável.
+Um teste unitário verifica uma unidade em isolamento; um teste de componente verifica uma parte integrada; um teste de integração verifica fronteiras como banco ou API. Cobertura mostra quais trechos foram executados, não se as verificações detectariam uma regra incorreta.
 
-TDD é o ciclo **falha observada → menor mudança para passar → refatoração mantendo o comportamento**. Se o teste passa antes da implementação, talvez não esteja cobrindo o requisito. Não deixe teste de integração depender de serviços ou dados reais.
+Para uma regra de preço, comece por uma entrada e uma expectativa que outra pessoa possa conferir. Depois acrescente limites e casos inválidos. O teste deve descrever comportamento importante, não detalhes internos que podem mudar sem afetar a experiência.
+
+TDD é o ciclo **falha observada → menor mudança para passar → refatoração mantendo o comportamento**. Se o teste passa antes da implementação, talvez não esteja cobrindo o requisito. Isole bancos e serviços externos para que a execução seja previsível.
 
 ## 3. Genéricos
 
-Generics permitem reutilizar algoritmos com tipos conhecidos em compilação:
+Generics permitem reutilizar algoritmos mantendo tipos conhecidos durante a compilação. A classe recebe um parâmetro `T` e pode guardar diferentes tipos sem convertê-los manualmente:
 
     class Caixa<T> {
         private final T valor;
@@ -46,32 +50,36 @@ Generics permitem reutilizar algoritmos com tipos conhecidos em compilação:
         }
     }
 
-Tipos genéricos reduzem casts e tornam contratos mais expressivos. Wildcards ajudam a aceitar famílias de tipos, mas a relação de leitura e escrita deve ser entendida antes de flexibilizar uma assinatura.
+Uma `Caixa<String>` retorna uma string sem cast explícito. Wildcards aceitam famílias de tipos, mas a relação entre leitura e escrita deve ser entendida antes de flexibilizar uma assinatura.
 
 ## 4. Anotações, reflexão, lambdas e streams
 
-Anotações acrescentam metadados, como configurar um framework ou identificar código de teste. Reflexão permite inspecionar tipos em execução; é poderosa, mas pode esconder dependências e exige cuidado com desempenho, segurança e encapsulamento.
+Anotações acrescentam metadados, como configurar um framework ou identificar código de teste. Reflexão permite inspecionar tipos em execução; é poderosa, mas pode esconder dependências e exige atenção a desempenho, segurança e encapsulamento.
 
-Lambda representa comportamento conciso que pode ser passado como valor. Streams descrevem operações sobre sequências, como filtrar e transformar; evite efeitos colaterais que tornem a ordem difícil de entender.
+Uma lambda representa comportamento conciso que pode ser passado como valor. Streams descrevem operações sobre sequências, como filtrar e transformar. Este exemplo seleciona nomes com pelo menos cinco letras:
 
     List<String> nomes = List.of("Ana", "Breno", "Caio");
     List<String> filtrados = nomes.stream()
         .filter(nome -> nome.length() >= 5)
         .toList();
 
-Conferir versão da linguagem é importante: métodos disponíveis e sintaxe mudam entre lançamentos.
+O resultado contém `Breno`. Leia da fonte para o resultado: obtenha o fluxo, mantenha os nomes que passam na condição e forme a lista final. Evite efeitos colaterais que tornem a ordem difícil de entender. Confira a versão Java do projeto, pois recursos e métodos disponíveis variam entre lançamentos.
 
 ## Prática guiada
 
-Uma classe Pedido cria seu próprio ClienteService, Banco e serviço de e-mail no construtor. Por que isso torna o teste difícil?
+Uma classe `Pedido` cria seu próprio `ClienteService`, `Banco` e serviço de e-mail no construtor. O teste precisa acessar a rede e o banco antes de conferir o cálculo do total.
 
 ### Resposta comentada
 
-A classe decide como obter colaboradores concretos; isso acopla regra, infraestrutura e efeitos externos. Receber abstrações pelo construtor deixa dependências explícitas e permite usar substitutos controlados em testes. Não significa que tudo precise de uma interface: limite o desenho ao que varia ou precisa de isolamento.
+A classe decide como obter colaboradores concretos. Isso mistura regra, infraestrutura e efeitos externos. Receba abstrações pelo construtor para deixar dependências visíveis e permitir substitutos controlados em testes.
+
+Isso não significa que tudo precise de uma interface. Crie uma abstração quando a dependência varia, precisa ser isolada ou representa um contrato relevante. Um objeto sem variação pode continuar simples.
 
 ## Projeto
 
-Refatore o CRUD em memória da nota Java anterior: mova regras para serviços com responsabilidade clara, crie um repositório genérico apenas se houver benefício e teste regras de preço, estoque e pedidos inválidos. Inclua ao menos um exemplo de composição e explique por que não usou herança.
+Refatore o CRUD em memória da nota Java anterior. Mova regras para serviços com responsabilidades claras. Crie um repositório genérico apenas se houver benefício e teste regras de preço, estoque e pedidos inválidos.
+
+Inclua um exemplo de composição e explique por que não usou herança. Compare o comportamento antes e depois da refatoração para mostrar que a estrutura mudou sem alterar o resultado esperado.
 
 ## Fontes
 
@@ -83,3 +91,5 @@ Refatore o CRUD em memória da nota Java anterior: mova regras para serviços co
 ## Próxima etapa
 
 Persista os modelos em bancos na nota [[16 - Fase 2 - Full Stack Java - Persistência]].
+
+---

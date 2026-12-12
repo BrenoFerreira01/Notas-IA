@@ -2,3 +2,4 @@
 - [[Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn]]
 - [[Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web]]
 - [[Roadmap para uma boa vaga de desenvolvedor web]]
+- [[RPD - Registro de pensamentos e desenvolvimento de habilidades]]

@@ -26,6 +26,7 @@
 - [[Next.js - como criar o frontend de um projeto]]
 - [[Next.js - como usar o básico]]
 - [[Notação Big O]]
+- [[O que é 'pwd' no linux]]
 - [[Pesquisa - perfis de desenvolvedores web em grandes empresas no LinkedIn]]
 - [[Pesquisa - requisitos mais recorrentes em vagas júnior de desenvolvimento web]]
 - [[Roadmap para uma boa vaga de desenvolvedor web]]
