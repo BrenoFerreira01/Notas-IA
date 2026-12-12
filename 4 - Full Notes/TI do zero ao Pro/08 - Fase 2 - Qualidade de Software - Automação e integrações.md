@@ -9,66 +9,78 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Selecionar automação que reduza risco e retrabalho, validar APIs e integrações, e interpretar testes de desempenho sem confundir ferramenta com estratégia.
+Nesta nota, você vai selecionar automações que reduzam risco e retrabalho, validar APIs e integrações e interpretar testes de desempenho sem confundir ferramenta com estratégia.
 
 ## 1. Fundamentos de JavaScript para testes
 
-Para ler automação, reconheça variáveis, funções, arrays, objetos, condição, repetição, módulos, promises e async/await. Em testes, mantenha a intenção clara: preparar estado, executar ação e conferir resultado. TDD é um ciclo em que um teste pequeno orienta a mudança de código; não substitui entendimento do requisito.
+Automação costuma preparar um estado, executar uma ação e conferir um resultado. Para entender os testes desta trilha, reconheça variáveis, funções, arrays, objetos, condições, repetições, módulos, promises e `async/await`.
+
+Uma promise representa uma operação que terminará depois, como consultar um serviço. `async/await` permite escrever esse fluxo em uma ordem mais fácil de acompanhar. Em um teste, não basta iniciar a ação: espere uma condição observável, como uma resposta ou uma mensagem na tela.
+
+TDD é um ciclo: escreva um teste pequeno, veja a regra falhar, altere o código e confirme que o teste passa. Ele orienta uma mudança; não substitui o entendimento do requisito.
 
 ## 2. Web e API
 
-Teste a camada adequada:
+Escolha o nível de teste pela regra que você quer verificar:
 
-- **Unidade:** função ou regra isolada.
-- **Componente/integração:** partes conectadas, como serviço e banco de teste.
+- **Unidade:** uma função ou regra isolada, como validar quantidade positiva.
+- **Componente ou integração:** partes conectadas, como serviço e banco de teste.
 - **API:** contrato, validação, autenticação, autorização e comportamento observável.
 - **Interface:** jornada real pelo navegador ou dispositivo.
 
-Para uma API REST, valide métodos, códigos de resposta, esquema JSON, cabeçalhos, paginação e erros. GET consulta; POST geralmente cria; PUT substitui um recurso; PATCH aplica alterações parciais; DELETE remove ou agenda remoção conforme o contrato. Idempotência e efeitos colaterais devem estar documentados. Swagger/OpenAPI descreve o contrato; Postman pode exercitar chamadas; automação deve garantir que as mesmas verificações possam ser repetidas.
+Uma API REST define como programas conversam. `GET` consulta; `POST` geralmente cria; `PUT` substitui um recurso; `PATCH` faz uma alteração parcial; `DELETE` remove ou agenda remoção conforme o contrato. Idempotência descreve se repetir a operação mantém o mesmo efeito. Documente efeitos colaterais para que uma repetição não crie compras duplicadas.
+
+Para cada chamada, confira método, código HTTP, esquema JSON, cabeçalhos, paginação e erros. OpenAPI descreve o contrato; Postman pode exercitar chamadas; testes automatizados permitem repetir as verificações. Em vez de conferir apenas se a resposta foi “200”, teste as regras que importam para o produto.
 
 ### Exemplo de contrato
 
-Para POST /pedidos, verifique corpo válido, produto inexistente, quantidade zero, ausência de autorização e repetição da requisição. Confirme código HTTP, campos de resposta, gravação esperada e que uma falha não deixe estado parcial. Em vez de testar apenas respostas “200”, confira regras de negócio.
+Para `POST /pedidos`, organize quatro casos: corpo válido, produto inexistente, quantidade zero e ausência de autorização. Em cada um, confira código HTTP, campos da resposta e estado gravado. Depois repita uma requisição válida com o mesmo identificador e confirme se o sistema evita pedido duplicado, caso o contrato prometa essa proteção.
+
+Se algo falhar, registre qual caso executou, qual resposta esperava e o que recebeu. Essa evidência ajuda a separar erro de validação, falha de autorização e problema de persistência.
 
 ## 3. Cypress e Selenium
 
-Cypress oferece execução integrada ao navegador e ferramentas de diagnóstico; Selenium WebDriver automatiza navegadores por uma API padronizada, com ecossistema e bindings para linguagens diferentes. Escolha pela arquitetura, navegadores, experiência da equipe e necessidade de integração.
+Cypress oferece execução integrada ao navegador e ferramentas de diagnóstico. Selenium WebDriver automatiza navegadores por uma API padronizada, com ecossistema e bindings para várias linguagens. Escolha pela arquitetura, navegadores exigidos, experiência da equipe e integração com o restante do projeto.
 
-Como exercício comparativo, execute um mesmo fluxo simples com o binding Selenium de Java, Python ou JavaScript e descreva setup, esperas e evidências. Ruby e C# também aparecem no ecossistema; confirme suporte e compatibilidade da versão antes de escolher.
+Como exercício comparativo, execute o mesmo fluxo simples com Selenium em Java, Python ou JavaScript. Registre preparação, forma de esperar por elementos e evidências que a ferramenta oferece. Ruby e C# também aparecem no ecossistema; confirme suporte e compatibilidade antes de escolher.
 
-Testes de interface ficam frágeis quando dependem de seletores visuais acidentais, esperas fixas e estado compartilhado. Prefira seletores estáveis definidos pela equipe, espere condições observáveis e isole dados. Não transforme cada detalhe de layout em teste de ponta a ponta.
+Testes de interface ficam frágeis quando dependem de seletores visuais acidentais, pausas fixas e estado compartilhado. Prefira seletores estáveis definidos pela equipe, espere condições observáveis e isole dados. Reserve testes de ponta a ponta para jornadas importantes; não transforme cada detalhe de layout em uma execução completa no navegador.
 
 ## 4. Mobile e device farms
 
-Planeje testes por sistema, versão, resolução, orientação, rede e permissões. Appium permite automatizar apps e navegadores móveis; uma device farm amplia combinações de aparelho, mas traz custo e diferenças de ambiente. Comece com jornadas críticas em poucos dispositivos e adicione cobertura conforme risco. Registre logs sem dados pessoais.
+Uma jornada móvel depende de sistema, versão, resolução, orientação, rede e permissões. Appium automatiza apps e navegadores móveis. Uma device farm amplia a combinação de aparelhos, mas adiciona custo e diferenças de ambiente.
 
-Em equipes nativas, testes unitários também podem usar ferramentas do ecossistema Kotlin para Android e Swift para iOS. Esses testes verificam regras e componentes locais; não substituem automação de jornada com Appium.
+Comece com jornadas críticas em poucos dispositivos e amplie a cobertura conforme o risco. Registre logs sem dados pessoais. Em equipes nativas, testes Kotlin para Android e Swift para iOS verificam regras e componentes locais; eles complementam, mas não substituem, uma jornada automatizada com Appium.
 
 ## 5. Banco de dados e contrato de integração
 
-Teste SQL com valores válidos e inválidos, filtros, JOIN, restrições e transações. Em NoSQL, teste estrutura do documento, consultas e operadores usados pela aplicação. Use dados isolados por execução; limpe a massa de teste de forma previsível. Verifique que a API não retorna campos internos ou dados de outro usuário.
+Teste SQL com valores válidos e inválidos, filtros, `JOIN`, restrições e transações. Em NoSQL, confira a estrutura dos documentos, consultas e operadores usados pela aplicação. Use dados isolados por execução e limpe a massa de teste de forma previsível.
+
+Verifique também o limite entre API e banco. Uma resposta não deve expor campos internos nem retornar dados de outra pessoa. Se o teste falha apenas depois de uma execução anterior, verifique se a massa de dados foi compartilhada sem controle.
 
 ## 6. Desempenho
 
-- **Carga:** comportamento sob volume esperado.
+Antes de iniciar um teste, defina o comportamento que quer medir:
+
+- **Carga:** resposta sob o volume esperado.
 - **Estresse:** ponto em que o sistema deixa de atender ao serviço.
-- **Pico:** resposta a aumentos súbitos.
-- **Endurance:** degradação em execução prolongada.
-- **Escalabilidade:** como a capacidade muda ao adicionar recursos.
+- **Pico:** reação a um aumento súbito.
+- **Endurance:** degradação durante uma execução prolongada.
+- **Escalabilidade:** como a capacidade muda quando recursos são adicionados.
 
-JMeter modela amostras e grupos de usuários. Registre ambiente, perfil de carga, dados, latência por percentil, taxa de erro e throughput. Um número isolado de requisições por segundo não explica a experiência. Execute somente em sistema próprio ou com autorização explícita; não teste serviços públicos de terceiros. No projeto, use como exercício uma carga controlada de 50 usuários virtuais contra a aplicação local, registre limites de parada e não trate essa quantidade como meta de desempenho universal.
+JMeter modela amostras e grupos de usuários. Registre ambiente, perfil de carga, dados, latência por percentil, taxa de erro e throughput. Uma quantidade isolada de requisições por segundo não explica a experiência da pessoa usuária.
 
-BlazeMeter e serviços de nuvem são opções gerenciadas para executar ou analisar carga; o serviço não elimina a necessidade de cenário reproduzível, autorização, orçamento e limites de execução.
+Como exercício, use carga controlada de 50 usuários virtuais contra a aplicação local. Defina limites para interromper, registre as condições e trate 50 apenas como valor de prática, não como meta universal. Execute somente em sistema próprio ou com autorização explícita. BlazeMeter e serviços de nuvem podem executar ou analisar carga, mas não substituem cenário reproduzível, autorização, orçamento e limites.
 
 ## Exercício e resposta
 
-Uma interface de checkout demora às vezes 8 segundos. O que registrar antes de automatizar uma carga?
+Uma interface de checkout demora às vezes 8 segundos. Antes de automatizar carga, registre versão e ambiente, os passos e dados usados, usuários concorrentes, ritmo de chegada, duração, percentis de latência, erros, CPU, memória e configuração de rede.
 
-**Resposta:** definir versão e ambiente, passos e dados, número de usuários concorrentes, ritmo de chegada, duração, percentis de latência, erros, CPU/memória e configuração da rede. Reproduzir primeiro um cenário pequeno e autorizado. Automatizar carga sem controle pode afetar outros usuários e não revela causa sozinho.
+Comece com um cenário pequeno e autorizado. Automatizar carga sem controle pode afetar outras pessoas e não revela a causa sozinho. Compare resultados entre execuções equivalentes e anote o que mudou no ambiente.
 
 ## Prática de portfólio
 
-Para uma API local fictícia, documente um contrato, escreva cenários positivos e negativos e automatize um fluxo simples de leitura e criação. Acrescente uma verificação de interface no navegador e explique quais casos não automatizou e por quê.
+Para uma API local fictícia, documente um contrato, escreva cenários positivos e negativos e automatize um fluxo simples de leitura e criação. Acrescente uma verificação de interface no navegador. Explique quais casos não automatizou, por que escolheu essa camada e que evidência coletaria se algo falhasse.
 
 ## Fontes
 
@@ -81,4 +93,6 @@ Para uma API local fictícia, documente um contrato, escreva cenários positivos
 
 ## Próxima etapa
 
-Integre os testes ao fluxo de entrega e conclua o projeto em [[09 - Fase 2 - Qualidade de Software - DevOps e projeto]].
+Integre verificações ao fluxo de entrega e conclua o projeto em [[09 - Fase 2 - Qualidade de Software - DevOps e projeto]].
+
+---

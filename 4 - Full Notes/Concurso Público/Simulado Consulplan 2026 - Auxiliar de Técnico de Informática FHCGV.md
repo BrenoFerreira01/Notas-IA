@@ -476,6 +476,9 @@ Redija um texto dissertativo-argumentativo de 20 a 30 linhas sobre o tema:
 
 Aborde, de forma organizada, como o suporte pode reduzir interrupções, proteger informações dos pacientes, diagnosticar problemas de estações e impressoras de rede e comunicar-se com os usuários e as equipes responsáveis.
 
+R=
+- 
+
 ### Rubrica de autocorreção da discursiva
 
 - Língua portuguesa e coesão: até 2,5 pontos, considerando norma culta, coesão, estrutura das frases, pontuação, ortografia e acentuação.

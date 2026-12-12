@@ -9,64 +9,74 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Nesta etapa, você experimenta cinco frentes antes de escolher uma especialização: análise de dados, ciência de dados, front-end, back-end e qualidade de software. As atividades abaixo usam o mesmo produto fictício — uma pequena loja de bairro — para tornar as diferenças visíveis.
+Nesta etapa, você vai experimentar cinco frentes antes de escolher uma especialização: análise de dados, ciência de dados, front-end, back-end e qualidade de software. Todas as atividades usam o mesmo cenário — uma loja de bairro que recebe pedidos pela internet. Isso ajuda a comparar o trabalho de cada área sem trocar de problema a cada seção.
 
 ## Como as áreas colaboram
 
-Imagine que clientes não conseguem concluir pedidos na loja. O time define primeiro o problema e o resultado desejado. A pessoa de front-end revisa a tela e suas interações; o back-end verifica API, regras e banco; QA identifica riscos e verifica correções. Analista de dados mede onde o fluxo falha. Cientista de dados só entra se houver uma pergunta preditiva que dados adequados possam responder. Nenhuma dessas funções trabalha isolada o tempo inteiro.
+Imagine que algumas pessoas não conseguem concluir um pedido. Primeiro, a equipe precisa localizar o que está acontecendo. A tela pode não responder, a API pode rejeitar o pedido, o estoque pode estar desatualizado ou o indicador pode contar pedidos de um jeito diferente do que a equipe imagina.
+
+Cada área investiga uma parte e compartilha evidências. Front-end observa a interação; back-end verifica as regras e a comunicação com o banco; QA organiza riscos e testa o fluxo; análise de dados mede em qual etapa as pessoas desistem. Ciência de dados só é necessária se houver uma pergunta de previsão que dados confiáveis possam responder. Uma função não substitui as outras.
 
 ### Análise de dados
 
-Transforma perguntas do negócio em métricas, consultas e explicações. Exemplo: “Em qual etapa as pessoas abandonam o pedido?” O trabalho inclui verificar definições, qualidade, período e cobertura dos dados; uma taxa sem denominador ou contexto engana.
+A pessoa analista transforma uma pergunta operacional em métricas, consultas e explicações. “Em qual etapa as pessoas abandonam o pedido?” é mais útil que “olhe os números”, porque aponta para uma decisão que a equipe pode tomar.
 
-**Experimente:** com 100 visitas e 20 pedidos concluídos, calcule a conversão: 20 / 100 = 20%. Pergunte que informações faltam antes de comparar com outro mês: tráfego, canal, período, definição de pedido e eventos duplicados.
+Antes de comparar meses, combine o que significa “pedido concluído”, qual período está incluído e quais canais entram na conta. Uma taxa sem denominador ou contexto pode parecer precisa e ainda assim induzir a equipe ao erro.
+
+**Experimente:** com 100 visitas e 20 pedidos concluídos, a conversão é `20 ÷ 100 = 20%`. Antes de comparar esse resultado com outro mês, verifique tráfego, canal, período, definição de pedido e eventos duplicados. Se as regras forem diferentes, a comparação não é justa.
 
 ### Ciência de dados
 
-Investiga padrões e constrói modelos quando uma previsão ou classificação é útil. Um modelo não prova causa e não substitui validação. Para prever atraso de entrega, dados históricos devem representar o uso futuro e não conter vazamento do resultado.
+A pessoa cientista investiga padrões e constrói modelos quando prever ou classificar algo ajuda a tomar uma decisão. O modelo estima um resultado com base em exemplos; não prova que uma coisa causou outra e não elimina a necessidade de conferir dados e erros.
 
-**Experimente:** defina a variável que deseja prever, duas entradas disponíveis antes da previsão e uma forma de avaliar o erro. Resposta possível: prever atraso (sim/não) usando distância e modalidade; comparar recall e precisão numa amostra separada. Não inclua a data real de entrega como entrada.
+Para prever atraso de entrega, use apenas informações disponíveis no momento em que a previsão será feita. Se o modelo receber a data real de entrega, verá a resposta antes de tentar prevê-la. Isso é **vazamento de dados**: uma informação que não estaria disponível no uso real entra no treinamento e faz o desempenho parecer melhor do que é.
+
+**Experimente:** defina o resultado que deseja prever, duas entradas disponíveis antes da previsão e uma medida de erro. Uma resposta possível é prever atraso (sim/não) usando distância e modalidade, depois comparar precisão e recall em uma amostra separada. A data real de entrega não pode ser uma entrada.
 
 ### Front-end
 
-Constrói a interface que a pessoa usa no navegador. HTML descreve estrutura, CSS apresentação e JavaScript comportamento. A experiência também depende de teclado, leitor de tela, velocidade e mensagens claras.
+A pessoa desenvolvedora front-end constrói a interface que a clientela vê no navegador. HTML descreve a estrutura, CSS controla a apresentação e JavaScript responde a interações. A tela também precisa funcionar com teclado e leitor de tela, carregar em conexões lentas e explicar quando algo falha.
 
-**Experimente:** desenhe um formulário de pedido com nome fictício do item, quantidade e botão. Liste três estados que a tela deve comunicar: pronto, enviando e erro. A fundação de web está em [[10 - Fase 2 - Base web compartilhada]].
+**Experimente:** desenhe um formulário de pedido com nome fictício do item, quantidade e botão. Antes de escrever código, descreva três estados que a tela deve comunicar: pronta para envio, enviando e erro. Essa sequência evita que o botão pareça não funcionar enquanto o pedido está sendo processado. A fundação de web está em [[10 - Fase 2 - Base web compartilhada]].
 
 ### Back-end
 
-Recebe requisições, valida regras, protege dados e conversa com serviços e bancos. Uma API não deve confiar que o navegador enviou valores válidos.
+A pessoa desenvolvedora back-end recebe requisições, valida regras, protege dados e conversa com serviços e bancos. Mesmo que a interface impeça quantidade negativa, a API precisa conferir esse valor também: uma requisição pode chegar de outro programa ou ser alterada antes de ser enviada.
 
-**Experimente:** descreva POST /pedidos com corpo contendo produto e quantidade. Resposta esperada: status de sucesso e identificador; estoque insuficiente deve gerar erro compreensível sem criar pedido.
+**Experimente:** descreva uma chamada `POST /pedidos` com o produto e a quantidade no corpo da requisição. Se houver estoque, a resposta deve confirmar a criação e devolver um identificador. Se não houver, o serviço deve explicar o erro sem criar um pedido parcial.
 
 ### Full stack
 
-Integra interface, API e persistência. “Saber tudo” não é requisito: é preciso entender os limites entre camadas, conversar com colegas e entregar um fluxo pequeno de ponta a ponta.
+Uma pessoa desenvolvedora full stack integra interface, API e persistência. Isso não significa conhecer todas as tecnologias nem trabalhar sem outras pessoas. Significa compreender os limites entre camadas e conseguir entregar um fluxo pequeno de ponta a ponta.
 
-**Experimente:** desenhe o caminho de um clique em “Comprar”: formulário → requisição HTTP → validação → banco → resposta → confirmação na tela. Marque duas falhas possíveis e quem ajudaria a investigá-las.
+**Experimente:** desenhe o caminho de um clique em “Comprar”: formulário → requisição HTTP → validação → banco → resposta → confirmação na tela. Marque uma falha que cada camada poderia produzir e indique que evidência ajudaria a investigá-la.
 
 ### Qualidade de software (QA)
 
-Ajuda a equipe a prevenir defeitos, esclarecer critérios e reunir evidências. Testar não é apenas procurar bugs no fim: revisão, teste exploratório, automação e análise de risco podem ocorrer ao longo do ciclo.
+QA ajuda a equipe a prevenir defeitos, esclarecer critérios e reunir evidências. Testar não é apenas procurar bugs no fim. Revisão, teste exploratório, automação e análise de risco podem acontecer enquanto o produto está sendo pensado e construído.
 
-**Experimente:** escreva um cenário:
+Um bom caso de teste descreve uma situação, uma ação e um resultado observável. Assim, duas pessoas conseguem comparar o que esperavam com o que aconteceu.
+
+**Experimente:** escreva um cenário para um pedido com quantidade positiva:
 
     Cenário: pedido com quantidade positiva
       Dado que existe estoque do item
       Quando a pessoa confirma 2 unidades
       Então o sistema registra o pedido e reduz o estoque em 2
 
-Adicione casos para quantidade zero, falta de estoque e envio repetido. Veja a trilha [[07 - Fase 2 - Qualidade de Software - Fundamentos e estratégia]].
+Adicione casos para quantidade zero, falta de estoque e envio repetido. No último caso, verifique se um clique duplo cria duas compras. Veja a trilha [[07 - Fase 2 - Qualidade de Software - Fundamentos e estratégia]].
 
 ## Escolhendo uma trilha
 
-Depois de fazer as cinco experiências, responda para cada uma de 1 a 5: “Quis continuar depois que a primeira parte terminou?”, “Gostei de investigar o tipo de problema?” e “Consigo imaginar uma próxima prática?”. Compare as respostas com o que você realmente produziu. Conversas com profissionais e novas experiências ajudam mais que um questionário isolado.
+Depois de fazer as cinco experiências, anote de 1 a 5 quanto cada atividade despertou vontade de continuar, interesse pelo tipo de problema e curiosidade para tentar algo mais difícil. Use a nota para comparar suas próprias impressões, não para decidir automaticamente.
+
+Confira também o que você produziu. Talvez tenha gostado de investigar por que o total está errado, ou de desenhar como o pedido chega ao serviço. A preferência pode mudar quando você conhece uma nova parte do trabalho. Conversas com profissionais e novas experiências ajudam mais que um questionário isolado.
 
 ## Exercício de integração
 
-Escreva uma página para uma loja fictícia, defina um endpoint de pedido, um indicador de conversão, uma pergunta que justificaria um modelo e três casos de teste. Indique qual parte você gostaria de aprofundar.
+Escreva uma página para a loja fictícia, defina um endpoint de pedido, um indicador de conversão, uma pergunta que justificaria um modelo e três casos de teste. Indique qual atividade você gostaria de aprofundar.
 
-**Resposta de referência:** a página coleta o identificador do produto e a quantidade; POST /pedidos valida estoque; conversão é pedidos concluídos dividido por sessões elegíveis; uma previsão só se justifica se houver decisão concreta (por exemplo, estimativa de demanda) e dados sem vazamento; casos de teste cobrem sucesso, estoque insuficiente e quantidade inválida. A preferência pode variar; não há escolha “certa”.
+**Resposta de referência:** a página coleta o identificador do produto e a quantidade; `POST /pedidos` valida estoque; conversão é pedidos concluídos divididos por sessões elegíveis; uma previsão só se justifica se houver decisão concreta (por exemplo, estimativa de demanda) e dados sem vazamento; casos de teste cobrem sucesso, estoque insuficiente e quantidade inválida. A preferência pode variar; não há escolha “certa”.
 
 ## Fontes
 
@@ -78,3 +88,5 @@ Escreva uma página para uma loja fictícia, defina um endpoint de pedido, um in
 
 - [[01 - Fase 1 - Pensamento computacional e lógica]]
 - [[00 - Comece aqui]]
+
+---

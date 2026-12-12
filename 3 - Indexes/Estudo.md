@@ -16,6 +16,7 @@
 - [[15 - Fase 2 - Full Stack Java - Design e testes]]
 - [[16 - Fase 2 - Full Stack Java - Persistência]]
 - [[17 - Fase 2 - Full Stack Java - Aplicações e sistemas]]
+- [[Como escrever uma redação de concurso público]]
 - [[Concursos de TI em Belém e Ananindeua - como procurar provas e estudar]]
 - [[Correção do Simulado Consulplan 2026 - Resultado e diagnóstico]]
 - [[ENADE - assuntos mais cobrados]]
@@ -37,3 +38,4 @@
 - [[RPD - Registro de pensamentos e desenvolvimento de habilidades]]
 - [[RSI - como usar o indicador]]
 - [[Simulado Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV]]
+- [[Simulado Direcionado 2 - Consulplan 2026 - Auxiliar de Técnico de Informática FHCGV]]

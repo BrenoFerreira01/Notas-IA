@@ -9,54 +9,64 @@ Tags: [[Estudo]], [[Programação]]
 
 ## Resultado de aprendizagem
 
-Ligar feedback de qualidade ao fluxo de entrega, testar contêineres e pipelines, avaliar controles de segurança e organizar evidências úteis para uma decisão de liberação.
+Nesta etapa, você conecta feedback de qualidade ao fluxo de entrega, testa contêineres e pipelines, avalia controles de segurança e organiza evidências para uma decisão de liberação.
 
 ## 1. QA em DevOps
 
-DevOps aproxima desenvolvimento e operações por colaboração, automação e feedback. CI integra mudanças frequentemente e executa verificações; entrega contínua mantém a solução pronta para publicar; implantação contínua automatiza a publicação segundo controles definidos. Um pipeline confiável começa com etapas rápidas e determinísticas e publica logs que não expõem segredos.
+DevOps aproxima desenvolvimento e operações por meio de colaboração, automação e feedback. Integração contínua (CI) junta mudanças com frequência e executa verificações. Entrega contínua mantém a versão pronta para publicar; implantação contínua automatiza a publicação conforme controles definidos.
 
-Docker empacota aplicação e dependências em imagens; contêineres são instâncias executadas a partir delas. Teste a imagem que será entregue: configuração, portas, usuário não privilegiado, saúde e dependências. Em CI, valide compilação, testes unitários, contrato, integração e artefato. GitHub Actions, Jenkins, GitLab CI e Azure Pipelines são opções; comandos e nomes variam entre provedores.
+Um pipeline confiável começa com etapas rápidas e repetíveis. Por exemplo: validar formatação e dependências, executar testes unitários, verificar contrato e integração, então construir o artefato. Se uma etapa falha, publique logs úteis sem expor segredos.
 
-Métricas ajudam a identificar tendência, não a premiar volume sem contexto. Registre tempo de feedback, falhas escapadas, taxa de retrabalho, estabilidade e cobertura por risco. Cobertura de linhas não diz se a regra de negócio foi validada.
+Docker empacota a aplicação e suas dependências em imagens. Contêineres são instâncias executadas a partir dessas imagens. Teste a mesma imagem que será entregue: configuração, portas, usuário não privilegiado, estado de saúde e dependências.
+
+GitHub Actions, Jenkins, GitLab CI e Azure Pipelines são alternativas. Compare permissões, configuração, relatórios e manutenção, além de onde os artefatos serão armazenados.
+
+Métricas ajudam a perceber tendências, mas volume sozinho não mede qualidade. Acompanhe tempo de feedback, falhas que escaparam, retrabalho, estabilidade e cobertura de risco. Cobertura de linhas não prova que as regras de negócio foram verificadas.
 
 ## 2. Segurança para quem testa
 
-Verificação de segurança deve ocorrer em aplicação própria ou laboratório criado para isso, com autorização e escopo explícitos. O OWASP Web Security Testing Guide organiza áreas como configuração, autenticação, autorização e validação de entrada. Use um ambiente isolado e dados fictícios.
+Verifique segurança somente em aplicação própria ou laboratório criado para isso, com autorização e escopo explícitos. O OWASP Web Security Testing Guide organiza áreas como configuração, autenticação, autorização e validação de entrada. Use ambiente isolado e dados fictícios.
 
-Defesas a verificar incluem consultas parametrizadas contra injeção, validação no servidor, autorização para cada recurso, cookies protegidos, gestão de sessão, limites de tentativas, mensagens de erro sem dados internos e menor privilégio. Em NoSQL, operadores e filtros também precisam de validação. Relate vulnerabilidade com reprodução mínima, impacto e correção; não explore serviços reais sem autorização.
+Entre as defesas a observar estão consultas parametrizadas contra injeção, validação no servidor, autorização para cada recurso, cookies protegidos, gestão de sessão, limites de tentativas, mensagens sem dados internos e princípio do menor privilégio. Em NoSQL, valide operadores e filtros também.
+
+Um relato defensivo contém reprodução mínima, impacto e correção sugerida. Evite testar serviços reais sem autorização e não compartilhe evidências que revelem dados ou credenciais.
 
 ## 3. Projeto final — loja fictícia
 
-Planeje, execute e relate testes para um fluxo de catálogo, carrinho e pedido.
+Planeje, execute e relate testes para o catálogo, carrinho e fluxo de pedido. Use este roteiro para mostrar como uma decisão de QA se transforma em evidência:
 
 ### Escopo
 
-- Histórias e critérios de aceitação para busca, carrinho, checkout e acompanhamento.
-- Mapa de riscos e plano de teste com níveis, ambientes, massa de dados e critérios de saída.
-- Verificações de interface, API e banco; um teste mobile ou justificativa para deixá-lo fora.
-- Testes de desempenho em ambiente local controlado, com carga documentada.
-- Pipeline de CI que execute checagens reproduzíveis e guarde relatórios sem tokens.
-- Repita a mesma etapa de CI em duas plataformas (por exemplo, GitHub Actions e Jenkins ou Azure Pipelines) e compare permissões, configuração, relatórios e manutenção.
-- Revisão de controles de autenticação, autorização e entrada no próprio ambiente.
+- Escreva histórias e critérios de aceitação para busca, carrinho, checkout e acompanhamento.
+- Faça um mapa de riscos e um plano com níveis de teste, ambientes, dados e critérios de saída.
+- Verifique interface, API e banco; inclua um teste mobile ou justifique por que não o fez.
+- Execute uma carga documentada em ambiente local controlado.
+- Monte um pipeline de CI que faça verificações repetíveis e guarde relatórios sem tokens.
+- Execute a mesma etapa de CI em duas plataformas, como GitHub Actions e Jenkins ou Azure Pipelines. Compare permissões, configuração, relatórios e manutenção.
+- Revise autenticação, autorização e validação de entrada no ambiente próprio.
 
 ### Entregáveis
 
-1. README com como executar e escopo autorizado.
-2. Histórias, critérios, riscos e plano.
-3. Evidência de casos automatizados e exploratórios.
+1. README com instruções para executar e escopo autorizado.
+2. Histórias, critérios, riscos e plano de teste.
+3. Evidências de casos automatizados e exploratórios.
 4. Relatório de defeitos e resultados de desempenho.
-5. Decisão de liberação: pronto, bloqueado ou pronto com risco aceito por responsável.
-6. Reflexão sobre cobertura que faltou e próximo experimento.
+5. Decisão de liberação: pronto, bloqueado ou pronto com risco aceito pela pessoa responsável.
+6. Registro de cobertura que faltou e do próximo experimento.
+
+Ao terminar, outra pessoa deve conseguir repetir ao menos uma verificação e entender por que a equipe tomou a decisão final.
 
 ### Exercício e gabarito
 
-Uma suíte de regressão passou, mas o pipeline usou um banco vazio e pulou permissões. A versão está pronta?
+Uma suíte de regressão passou, mas o pipeline usou um banco vazio e pulou testes de permissão. A versão está pronta?
 
-**Gabarito:** não há evidência suficiente. O relatório deve explicitar ambiente e lacunas. Acrescente fixture controlada e casos para usuário autorizado e não autorizado; execute a suíte na configuração de integração prevista. Aprovação de risco é decisão do responsável pelo produto, não do teste automatizado.
+**Gabarito:** ainda não há evidência suficiente. O relatório precisa declarar o ambiente e as lacunas. Acrescente uma fixture controlada e casos de usuário autorizado e não autorizado; execute a suíte na configuração de integração prevista. A pessoa responsável pelo produto aceita ou rejeita riscos; um teste automatizado não toma essa decisão sozinho.
 
 ## Carreira e portfólio
 
-Mantenha no portfólio um exemplo de plano, um relatório claro e um teste automatizado com contexto. Explique sua contribuição e o que aprendeu; não divulgue código ou evidências de projetos de terceiros. Como próximo passo, escolha um tópico para aprofundar: automação web/API, teste mobile, desempenho ou segurança defensiva.
+Mantenha um exemplo de plano, um relatório claro e um teste automatizado acompanhado de contexto. Explique sua contribuição e o que aprendeu; não divulgue código ou evidências de projetos de terceiros.
+
+Escolha um próximo tema para aprofundar: automação web/API, testes mobile, desempenho ou segurança defensiva. Um artefato bem explicado mostra seu raciocínio com mais clareza do que uma lista de ferramentas.
 
 ## Fontes
 
@@ -73,3 +83,5 @@ Mantenha no portfólio um exemplo de plano, um relatório claro e um teste autom
 - [[07 - Fase 2 - Qualidade de Software - Fundamentos e estratégia]]
 - [[08 - Fase 2 - Qualidade de Software - Automação e integrações]]
 - [[00 - Comece aqui]]
+
+---
